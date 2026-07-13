@@ -1,0 +1,1598 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คู่มือการนำเข้าสินค้าเกษตรออสเตรเลีย / Australia Agricultural Import Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Thai:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root, [data-theme="light"] {
+  --color-bg: #f5f7f2; --color-surface: #ffffff; --color-surface-2: #f0f4ed;
+  --color-surface-offset: #e8ede3; --color-divider: #d5dccf; --color-border: #c8d3c0;
+  --color-text: #1e2a18; --color-text-muted: #5a6b52; --color-text-faint: #8fa083;
+  --color-primary: #2d6a1f; --color-primary-hover: #1f4d15;
+  --color-primary-light: #e8f4e4; --color-primary-highlight: #c8e6c0;
+  --color-warning: #b45309; --color-warning-light: #fef3c7;
+  --color-error: #b91c1c; --color-error-light: #fee2e2;
+  --color-success: #166534; --color-success-light: #dcfce7;
+  --color-blue: #1d4ed8; --color-blue-light: #dbeafe;
+  --color-orange: #c2410c; --color-orange-light: #ffedd5;
+  --color-purple: #7e22ce; --color-purple-light: #f3e8ff;
+  --radius-sm: 0.375rem; --radius-md: 0.5rem; --radius-lg: 0.75rem;
+  --radius-xl: 1rem; --radius-2xl: 1.5rem;
+  --shadow-sm: 0 1px 3px rgba(30,42,24,0.08); --shadow-md: 0 4px 12px rgba(30,42,24,0.10);
+  --shadow-lg: 0 8px 32px rgba(30,42,24,0.12);
+  --font-display: 'Instrument Serif', 'Noto Sans Thai', Georgia, serif; --font-body: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem); --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem); --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+  --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem); --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3rem);
+  --space-1:.25rem; --space-2:.5rem; --space-3:.75rem; --space-4:1rem; --space-5:1.25rem;
+  --space-6:1.5rem; --space-8:2rem; --space-10:2.5rem; --space-12:3rem; --space-16:4rem;
+  --transition: 180ms cubic-bezier(0.16,1,0.3,1);
+}
+[data-theme="dark"] {
+  --color-bg: #141a11; --color-surface: #1c2518; --color-surface-2: #22301c;
+  --color-surface-offset: #1a2215; --color-divider: #2a3824; --color-border: #354530;
+  --color-text: #d4e0cc; --color-text-muted: #7a9470; --color-text-faint: #536649;
+  --color-primary: #4caf50; --color-primary-hover: #81c784;
+  --color-primary-light: #1a3018; --color-primary-highlight: #2a4824;
+  --color-warning: #fbbf24; --color-warning-light: #3a2800;
+  --color-error: #f87171; --color-error-light: #3a1010;
+  --color-success: #4ade80; --color-success-light: #0d2f1a;
+  --color-blue: #60a5fa; --color-blue-light: #0f1f3a;
+  --color-orange: #fb923c; --color-orange-light: #3a1800;
+  --color-purple: #c084fc; --color-purple-light: #2a0f3a;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-body); font-size: var(--text-base); color: var(--color-text);
+  background: var(--color-bg); min-height: 100dvh; line-height: 1.6;
+  transition: background var(--transition), color var(--transition); }
+img { display: block; max-width: 100%; }
+a { color: var(--color-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { cursor: pointer; font: inherit; color: inherit; background: none; border: none; }
+
+/* NAV */
+.nav { position: sticky; top: 0; z-index: 100; background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border); box-shadow: var(--shadow-sm);
+  padding: var(--space-3) var(--space-6); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.nav-logo { display: flex; align-items: center; gap: var(--space-3);
+  font-family: var(--font-display); font-size: var(--text-lg);
+  color: var(--color-primary); white-space: nowrap; }
+.nav-tabs { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.nav-tab { padding: var(--space-2) var(--space-4); border-radius: var(--radius-lg);
+  border: 1px solid transparent; font-size: var(--text-sm); font-weight: 500;
+  color: var(--color-text-muted); transition: all var(--transition); }
+.nav-tab:hover { background: var(--color-surface-2); color: var(--color-text); }
+.nav-tab.active { background: var(--color-primary-light); color: var(--color-primary); border-color: var(--color-primary-highlight); }
+.theme-toggle { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;
+  border-radius: var(--radius-lg); border: 1px solid var(--color-border);
+  background: var(--color-surface-2); color: var(--color-text-muted); transition: all var(--transition); }
+.theme-toggle:hover { color: var(--color-text); }
+
+/* MOBILE TABS */
+.mobile-tabs { display: none; overflow-x: auto; gap: var(--space-2); padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border); background: var(--color-surface); }
+.mobile-tab { flex-shrink: 0; padding: var(--space-2) var(--space-4); border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border); font-size: var(--text-sm); font-weight: 500;
+  color: var(--color-text-muted); white-space: nowrap; transition: all var(--transition); }
+.mobile-tab.active { background: var(--color-primary-light); color: var(--color-primary); border-color: var(--color-primary-highlight); }
+@media (max-width: 768px) { .nav-tabs { display: none; } .mobile-tabs { display: flex; } .case-hero-inner { grid-template-columns: 1fr !important; } }
+
+/* PAGES */
+.page { display: none; }
+.page.active { display: block; }
+
+/* HERO */
+.hero { background: linear-gradient(135deg, #2d6a1f 0%, #1a4512 100%); color: #fff;
+  padding: var(--space-16) var(--space-8); text-align: center; }
+.hero h1 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 400; line-height: 1.15; margin-bottom: var(--space-4); }
+.hero p { font-size: var(--text-base); opacity: 0.88; max-width: 640px; margin: 0 auto var(--space-6); }
+.hero-badges { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; }
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px;
+  border-radius: 9999px; font-size: var(--text-xs); font-weight: 500;
+  background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.3); color: #fff; }
+
+/* CONTAINER */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 var(--space-6); }
+.section { padding: var(--space-10) 0; }
+.section-title { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 400; margin-bottom: var(--space-2); }
+.section-sub { color: var(--color-text-muted); font-size: var(--text-sm); margin-bottom: var(--space-6); }
+.divider { height: 1px; background: var(--color-divider); margin: var(--space-10) 0; }
+
+/* PRODUCT SELECTOR */
+.selector-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: var(--space-3); margin-bottom: var(--space-8); }
+.product-card { padding: var(--space-4); border-radius: var(--radius-xl); border: 2px solid var(--color-border);
+  background: var(--color-surface); cursor: pointer; transition: all var(--transition);
+  text-align: center; box-shadow: var(--shadow-sm); }
+.product-card:hover { border-color: var(--color-primary); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.product-card.selected { border-color: var(--color-primary); background: var(--color-primary-light); }
+.product-card-icon { font-size: 2rem; margin-bottom: var(--space-2); }
+.product-card-name { font-weight: 600; font-size: var(--text-sm); margin-bottom: 2px; }
+.product-card-type { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+/* DECISION TREE */
+.tree-wrapper { display: flex; flex-direction: column; align-items: center; }
+.tree-connector { width: 2px; height: 28px; background: var(--color-divider); }
+.tree-node { width: 100%; max-width: 800px; border-radius: var(--radius-xl); border: 1.5px solid var(--color-border);
+  background: var(--color-surface); box-shadow: var(--shadow-sm); overflow: hidden; transition: box-shadow var(--transition); }
+.tree-node:hover { box-shadow: var(--shadow-md); }
+.node-header { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-4) var(--space-5); cursor: pointer; user-select: none; }
+.node-number { width: 32px; height: 32px; border-radius: 50%; background: var(--color-primary); color: #fff;
+  font-weight: 700; font-size: var(--text-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.node-title-block { flex: 1; }
+.node-title { font-weight: 600; font-size: var(--text-base); }
+.node-agency { font-size: var(--text-xs); color: var(--color-text-muted); margin-top: 2px; }
+.node-toggle { width: 24px; height: 24px; flex-shrink: 0; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border); background: var(--color-surface-2);
+  display: flex; align-items: center; justify-content: center; font-size: 11px;
+  color: var(--color-text-muted); transition: transform var(--transition); }
+.tree-node.expanded .node-toggle { transform: rotate(90deg); }
+.node-body { display: none; padding: var(--space-4) var(--space-5); border-top: 1px solid var(--color-divider); }
+.node-body.open { display: block; }
+.node-desc { font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--space-4); line-height: 1.7; }
+
+/* OUTCOMES */
+.outcomes { display: flex; flex-direction: column; gap: var(--space-2); margin-bottom: var(--space-4); }
+.outcome { display: flex; align-items: flex-start; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); border: 1px solid transparent; font-size: var(--text-sm); }
+.outcome-yes { background: var(--color-success-light); border-color: #86efac; }
+.outcome-no { background: var(--color-primary-light); border-color: var(--color-primary-highlight); }
+.outcome-stop { background: var(--color-error-light); border-color: #fca5a5; }
+.outcome-warn { background: var(--color-warning-light); border-color: #fcd34d; }
+.outcome-info { background: var(--color-blue-light); border-color: #93c5fd; }
+.outcome-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+.outcome-content { flex: 1; color: var(--color-text); }
+.outcome-label { font-weight: 700; font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 3px; }
+.outcome-text { font-size: var(--text-sm); line-height: 1.6; }
+
+/* LINKS ROW */
+.links-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+.link-chip { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px;
+  border-radius: 9999px; background: var(--color-primary-light); border: 1px solid var(--color-primary-highlight);
+  color: var(--color-primary); font-size: var(--text-xs); font-weight: 500; text-decoration: none; transition: all var(--transition); }
+.link-chip:hover { background: var(--color-primary-highlight); text-decoration: none; }
+.link-chip-blue { background: var(--color-blue-light); border-color: #93c5fd; color: var(--color-blue); }
+.link-chip-blue:hover { background: #bfdbfe; }
+.link-chip-warn { background: var(--color-warning-light); border-color: #fcd34d; color: var(--color-warning); }
+.link-chip-warn:hover { background: #fde68a; }
+
+/* TYPE TAGS */
+.type-tags { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-3); }
+.type-tag { padding: 2px 8px; border-radius: 9999px; font-size: var(--text-xs); font-weight: 500; border: 1px solid transparent; }
+.tag-plant { background: var(--color-success-light); color: var(--color-success); border-color: #86efac; }
+.tag-animal { background: var(--color-warning-light); color: var(--color-warning); border-color: #fcd34d; }
+.tag-processed { background: var(--color-blue-light); color: var(--color-blue); border-color: #93c5fd; }
+.tag-agro { background: var(--color-purple-light); color: var(--color-purple); border-color: #d8b4fe; }
+
+/* TABLE */
+.data-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); margin: var(--space-4) 0; }
+.data-table th { background: var(--color-surface-2); padding: var(--space-3) var(--space-4); text-align: left;
+  font-weight: 600; color: var(--color-text-muted); font-size: var(--text-xs); text-transform: uppercase;
+  letter-spacing: 0.05em; border-bottom: 2px solid var(--color-border); }
+.data-table td { padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--color-divider); vertical-align: top; }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: var(--color-surface-2); }
+
+/* INFO BOX */
+.info-box { padding: var(--space-4) var(--space-5); border-radius: var(--radius-xl); border-left: 4px solid;
+  margin: var(--space-4) 0; font-size: var(--text-sm); line-height: 1.7; }
+.info-box-green { background: var(--color-success-light); border-color: var(--color-success); }
+.info-box-orange { background: var(--color-warning-light); border-color: var(--color-warning); }
+.info-box-red { background: var(--color-error-light); border-color: var(--color-error); }
+.info-box-blue { background: var(--color-blue-light); border-color: var(--color-blue); }
+.info-box strong { display: block; margin-bottom: var(--space-2); font-size: var(--text-base); }
+
+/* CASE HERO */
+.case-hero { background: linear-gradient(135deg, #0d5c34 0%, #1a7a4e 60%, #0f6040 100%); color: #fff; padding: var(--space-12) var(--space-8); }
+.case-hero-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10); align-items: center; }
+.case-hero h1 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 400; line-height: 1.15; margin-bottom: var(--space-4); }
+.case-hero p { opacity: 0.88; font-size: var(--text-sm); line-height: 1.7; }
+.case-stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+.case-stat { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); border-radius: var(--radius-xl); padding: var(--space-4); }
+.case-stat-value { font-size: var(--text-lg); font-weight: 700; margin-bottom: 2px; }
+.case-stat-label { font-size: var(--text-xs); opacity: 0.8; }
+
+/* TIMELINE */
+.timeline { position: relative; padding-left: var(--space-10); }
+.timeline::before { content: ''; position: absolute; left: 15px; top: 0; bottom: 0; width: 2px; background: var(--color-divider); }
+.timeline-item { position: relative; margin-bottom: var(--space-6); }
+.timeline-dot { position: absolute; left: -36px; top: 4px; width: 28px; height: 28px;
+  border-radius: 50%; background: var(--color-primary); color: #fff; font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; border: 3px solid var(--color-bg); box-shadow: var(--shadow-sm); }
+.timeline-content { background: var(--color-surface); border-radius: var(--radius-xl); border: 1px solid var(--color-border); padding: var(--space-5); box-shadow: var(--shadow-sm); }
+.timeline-phase { font-size: var(--text-xs); font-weight: 600; color: var(--color-primary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-1); }
+.timeline-title { font-weight: 600; font-size: var(--text-base); margin-bottom: var(--space-3); }
+.timeline-body { font-size: var(--text-sm); color: var(--color-text); line-height: 1.7; }
+.timeline-body ul { padding-left: var(--space-5); margin-top: var(--space-2); }
+.timeline-body li { margin-bottom: var(--space-1); }
+
+/* BROKER GRID */
+.broker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-4); }
+.broker-card { background: var(--color-surface); border-radius: var(--radius-xl); border: 1px solid var(--color-border);
+  padding: var(--space-5); box-shadow: var(--shadow-sm); transition: all var(--transition); }
+.broker-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.broker-name { font-weight: 700; font-size: var(--text-base); margin-bottom: var(--space-1); }
+.broker-spec { font-size: var(--text-xs); color: var(--color-text-muted); margin-bottom: var(--space-3); }
+.broker-tags { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-3); }
+.broker-tag { padding: 2px 8px; border-radius: 9999px; font-size: var(--text-xs); font-weight: 500; }
+.broker-web { display: inline-flex; align-items: center; gap: 4px; font-size: var(--text-sm); font-weight: 500; color: var(--color-primary); }
+.broker-rec { display: flex; gap: var(--space-2); margin-top: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--color-divider); font-size: var(--text-xs); color: var(--color-text-muted); }
+
+/* DISCLAIMER */
+.disclaimer { background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-xl);
+  padding: var(--space-5); font-size: var(--text-xs); color: var(--color-text-muted); line-height: 1.7; margin: var(--space-8) 0; }
+
+/* STATUS PILLS */
+.pill-req { color: var(--color-error); font-weight: 600; }
+.pill-rec { color: var(--color-warning); font-weight: 600; }
+.pill-opt { color: var(--color-success); font-weight: 600; }
+
+/* FOOTER */
+footer { background: var(--color-surface); border-top: 1px solid var(--color-border);
+  padding: var(--space-8); text-align: center; font-size: var(--text-xs); color: var(--color-text-muted); }
+
+/* ── Category filter enhancements ────────────────────────── */
+.cat-banner{display:none;align-items:center;gap:var(--space-3);background:var(--color-primary-light);border:1px solid var(--color-primary-highlight);border-radius:var(--radius-md);padding:var(--space-3) var(--space-4);margin-bottom:var(--space-4);font-size:var(--text-sm);color:var(--color-primary);font-weight:600;}
+.cat-banner-x{cursor:pointer;margin-left:auto;font-size:1rem;opacity:.7;}
+.cat-banner-x:hover{opacity:1;}
+.cat-note{margin-top:var(--space-3);padding:var(--space-3) var(--space-4);border-left:3px solid var(--color-primary);background:var(--color-primary-light);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:var(--text-sm);}
+tr.row-highlight td{background:var(--color-primary-light)!important;font-weight:600;}
+tr.row-dim td{opacity:.35;}
+
+/* ── Bilingual language toggle ────────────────────────────── */
+html[data-lang="th"] .lang-en{display:none!important;}
+html[data-lang="en"] .lang-th{display:none!important;}
+html[data-lang="th"] .lang-th{font-family:'Noto Sans Thai','Inter',system-ui,sans-serif;}
+.lang-toggle{height:36px;padding:0 var(--space-3);display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  border-radius:var(--radius-lg);border:1px solid var(--color-border);background:var(--color-surface-2);
+  color:var(--color-text-muted);font-size:var(--text-sm);font-weight:600;transition:all var(--transition);}
+.lang-toggle:hover{color:var(--color-text);}
+.lang-toggle .lt-on{color:var(--color-primary);}
+.nav-actions{display:flex;align-items:center;gap:var(--space-2);}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">
+    <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-label="Logo">
+      <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M14 6C14 6 9 10 9 15c0 3.3 2.2 6 5 6s5-2.7 5-6c0-5-5-9-5-9Z" fill="currentColor" opacity="0.15"/>
+      <path d="M14 6C14 6 9 10 9 15c0 3.3 2.2 6 5 6s5-2.7 5-6c0-5-5-9-5-9Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <line x1="14" y1="12" x2="14" y2="21" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="14" y1="15" x2="11" y2="12.5" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="14" y1="17.5" x2="17" y2="15" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <span class="lang lang-th">คู่มือนำเข้าสินค้าเกษตรออสเตรเลีย</span><span class="lang lang-en">Australia Agri Import Guide</span>
+  </div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showPage('general')" id="tab-general">🌿 <span class="lang lang-th">แผนผังการตัดสินใจ (ภาพรวม)</span><span class="lang lang-en">General Decision Tree</span></button>
+    <button class="nav-tab" onclick="showPage('casestudy')" id="tab-casestudy">📋 <span class="lang lang-th">ตัวอย่างประกอบ: กรณีศึกษา</span><span class="lang lang-en">Worked Example</span></button>
+  </div>
+  <div class="nav-actions">
+    <button class="lang-toggle" onclick="setLang(document.documentElement.getAttribute('data-lang')==='th'?'en':'th')" aria-label="Switch language / เปลี่ยนภาษา" id="lang-toggle-btn">
+      <span class="lt-th lt-on">TH</span> / <span class="lt-en">EN</span>
+    </button>
+    <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+    </button>
+  </div>
+</nav>
+<div class="mobile-tabs">
+  <button class="mobile-tab active" onclick="showPage('general')" id="mob-tab-general">🌿 <span class="lang lang-th">ภาพรวม</span><span class="lang lang-en">General Tree</span></button>
+  <button class="mobile-tab" onclick="showPage('casestudy')" id="mob-tab-casestudy">📋 <span class="lang lang-th">ตัวอย่างประกอบ</span><span class="lang lang-en">Worked Example</span></button>
+</div>
+
+<!-- ===========================
+     PAGE 1: GENERAL TREE
+     =========================== -->
+<div class="page active" id="page-general">
+<div class="hero">
+  <h1><span class="lang lang-th">แผนผังการตัดสินใจ<br>การนำเข้าสินค้าเกษตรและเกษตรอุตสาหกรรมสู่ออสเตรเลีย</span><span class="lang lang-en">Australia Agricultural &amp; Agro-Industrial<br>Import Decision Tree</span></h1>
+  <p><span class="lang lang-th">คู่มือทีละขั้นสำหรับผู้ส่งออกไทยและผู้นำเข้าออสเตรเลีย ครอบคลุมสินค้าทุกหมวดหมู่ ตั้งแต่ผลิตผลสด อาหารแปรรูป ไปจนถึงสินค้าเกษตรอุตสาหกรรม กรณีศึกษาเป็นเพียงตัวอย่างประกอบเท่านั้น ทุกขั้นตอนมีลิงก์ไปยังเว็บท่าหน่วยงานราชการของออสเตรเลียและไทยโดยตรง</span><span class="lang lang-en">A step-by-step guide for Thai exporters and Australian importers — covering all major product categories from fresh produce to processed food and industrial agri-goods. Worked examples are for illustration only. Every step includes direct links to official Australian and Thai government portals.</span></p>
+  <div class="hero-badges">
+    <span class="badge">🌿 <span class="lang lang-th">ผลิตผลสด</span><span class="lang lang-en">Fresh Produce</span></span>
+    <span class="badge">🍶 <span class="lang lang-th">อาหารแปรรูป</span><span class="lang lang-en">Processed Food</span></span>
+    <span class="badge">🐄 <span class="lang lang-th">ผลิตภัณฑ์จากสัตว์</span><span class="lang lang-en">Animal Products</span></span>
+    <span class="badge">🏭 <span class="lang lang-th">เกษตรอุตสาหกรรม</span><span class="lang lang-en">Agro-Industrial</span></span>
+    <span class="badge">🌾 <span class="lang lang-th">เมล็ดพันธุ์และธัญพืช</span><span class="lang lang-en">Seeds &amp; Grain</span></span>
+    <span class="badge">🥤 <span class="lang lang-th">เครื่องดื่มจากพืช</span><span class="lang lang-en">Plant Beverages</span></span>
+  </div>
+</div>
+
+<div class="container section">
+
+  <!-- PRODUCT SELECTOR -->
+  <h2 class="section-title"><span class="lang lang-th">เลือกหมวดหมู่สินค้าของท่าน</span><span class="lang lang-en">Select Your Product Category</span></h2>
+  <p class="section-sub"><span class="lang lang-th">เลือกหมวดหมู่เพื่อเน้นข้อสังเกตเฉพาะสินค้าในแต่ละขั้น ทุกหมวดหมู่ใช้กระบวนการหลักเดียวกัน</span><span class="lang lang-en">Choose a category to highlight product-specific notes in each step. All categories share the same core process.</span></p>
+  <div class="selector-grid">
+    <div class="product-card selected" onclick="selectCategory(this)" data-cat="all">
+      <div class="product-card-icon">📋</div>
+      <div class="product-card-name"><span class="lang lang-th">ทุกหมวดหมู่</span><span class="lang lang-en">All Categories</span></div>
+      <div class="product-card-type"><span class="lang lang-th">ภาพรวมทั่วไป</span><span class="lang lang-en">General overview</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="fresh">
+      <div class="product-card-icon">🥝</div>
+      <div class="product-card-name"><span class="lang lang-th">ผลิตผลสด</span><span class="lang lang-en">Fresh Produce</span></div>
+      <div class="product-card-type"><span class="lang lang-th">ผลไม้ ผัก น้ำผลไม้สด</span><span class="lang lang-en">Fruit, veg, fresh juice</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="processed">
+      <div class="product-card-icon">🥫</div>
+      <div class="product-card-name"><span class="lang lang-th">อาหารแปรรูป</span><span class="lang lang-en">Processed Food</span></div>
+      <div class="product-card-type"><span class="lang lang-th">กระป๋อง อบแห้ง บรรจุภัณฑ์</span><span class="lang lang-en">Canned, dried, packaged</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="animal">
+      <div class="product-card-icon">🥩</div>
+      <div class="product-card-name"><span class="lang lang-th">ผลิตภัณฑ์จากสัตว์</span><span class="lang lang-en">Animal Products</span></div>
+      <div class="product-card-type"><span class="lang lang-th">เนื้อ นม อาหารทะเล</span><span class="lang lang-en">Meat, dairy, seafood</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="grain">
+      <div class="product-card-icon">🌾</div>
+      <div class="product-card-name"><span class="lang lang-th">เมล็ดพันธุ์ ธัญพืชและอาหารสัตว์</span><span class="lang lang-en">Seeds, Grain &amp; Feed</span></div>
+      <div class="product-card-type"><span class="lang lang-th">อาหารสัตว์ อาหารสัตว์น้ำ</span><span class="lang lang-en">Stockfeed, aquafeed</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="agro">
+      <div class="product-card-icon">🏭</div>
+      <div class="product-card-name"><span class="lang lang-th">เกษตรอุตสาหกรรม</span><span class="lang lang-en">Agro-Industrial</span></div>
+      <div class="product-card-type"><span class="lang lang-th">ไม้ เส้นใย ปุ๋ย</span><span class="lang lang-en">Timber, fibre, fertiliser</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="beverage">
+      <div class="product-card-icon">🥤</div>
+      <div class="product-card-name"><span class="lang lang-th">เครื่องดื่มจากพืช</span><span class="lang lang-en">Plant Beverages</span></div>
+      <div class="product-card-type"><span class="lang lang-th">น้ำผลไม้ น้ำมะพร้าว</span><span class="lang lang-en">Juice, coconut water</span></div>
+    </div>
+    <div class="product-card" onclick="selectCategory(this)" data-cat="supplement">
+      <div class="product-card-icon">💊</div>
+      <div class="product-card-name"><span class="lang lang-th">สมุนไพรและผลิตภัณฑ์เสริมอาหาร</span><span class="lang lang-en">Herbal &amp; Supplements</span></div>
+      <div class="product-card-type"><span class="lang lang-th">สินค้าภายใต้กำกับของ TGA</span><span class="lang lang-en">TGA-regulated products</span></div>
+    </div>
+  </div>
+
+  <div class="info-box info-box-blue">
+    <strong><span class="lang lang-th">⚠️ เริ่มที่นี่: BICON เป็นขั้นตอนบังคับ</span><span class="lang lang-en">⚠️ Start Here: BICON is Mandatory</span></strong>
+    <span class="lang lang-th">การนำเข้าสินค้าสู่ออสเตรเลียทุกกรณีเริ่มต้นที่ BICON (ระบบเงื่อนไขการนำเข้าด้านความปลอดภัยทางชีวภาพ) ซึ่งเป็นแหล่งข้อมูลทางกฎหมายเพียงแห่งเดียวว่าสินค้าใดอนุญาต ห้าม หรืออนุญาตโดยมีเงื่อนไข ควรตรวจสอบก่อนดำเนินการขั้นอื่น และตรวจซ้ำทุกครั้งก่อนการส่งมอบใหม่ เนื่องจากเงื่อนไขอาจเปลี่ยนแปลง</span><span class="lang lang-en">Every Australia import journey begins at BICON — the Biosecurity Import Conditions system. It is the single authoritative source for what is allowed, prohibited, or conditionally permitted. Use it before any other step and always re-check before each new shipment as conditions change.</span>
+    <div class="links-row">
+      <a class="link-chip link-chip-blue" href="https://bicon.agriculture.gov.au" target="_blank" rel="noopener">🔍 bicon.agriculture.gov.au</a>
+      <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food" target="_blank" rel="noopener">🍎 DAFF Imported Food</a>
+      <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products" target="_blank" rel="noopener">🌿 DAFF Plant Products</a>
+    </div>
+  </div>
+
+  <!-- TREE -->
+    <div class="cat-banner" id="cat-banner">
+    <span>🔍</span>
+    <span id="cat-banner-label"></span>
+    <span class="cat-banner-x" onclick="selectCategory(document.querySelector('[data-cat=all]'))">✕ Clear filter</span>
+  </div>
+<div class="tree-wrapper" id="tree">
+
+    <!-- NODE 1 -->
+    <div class="tree-node expanded" id="node-1">
+      <div class="node-header" onclick="toggleNode('node-1')">
+        <div class="node-number">1</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">ตรวจสอบ BICON: สินค้าอนุญาตนำเข้าหรือไม่? มีเงื่อนไขใดบ้าง?</span><span class="lang lang-en">Check BICON: Is the product permitted? What conditions apply?</span></div>
+          <div class="node-agency"><span class="lang lang-th">DAFF — กรมเกษตร ประมง และป่าไม้ออสเตรเลีย</span><span class="lang lang-en">DAFF — Department of Agriculture, Fisheries and Forestry</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body open">
+        <p class="node-desc"><span class="lang lang-th">ค้นหาใน BICON ด้วยคำอธิบายสินค้าหรือพิกัดอัตราศุลกากร (HS code) นี่คือแหล่งอ้างอิงทางกฎหมายสำหรับเงื่อนไขการนำเข้าด้านความปลอดภัยทางชีวภาพของออสเตรเลีย ใช้กับสินค้าทุกหมวด — อาหาร พืช สัตว์ ไม้ และเกษตรอุตสาหกรรม</span><span class="lang lang-en">Search BICON by product description or HS tariff code. This is the definitive legal reference for Australia's biosecurity import conditions. It applies to ALL product categories — food, plant, animal, timber, and agro-industrial.</span></p>
+        <div class="type-tags">
+          <span class="type-tag tag-plant">🌿 <span class="lang lang-th">สินค้าที่มีแหล่งกำเนิดจากพืชทั้งหมด</span><span class="lang lang-en">All plant-origin products</span></span>
+          <span class="type-tag tag-animal">🐄 <span class="lang lang-th">สินค้าที่ได้จากสัตว์ทั้งหมด</span><span class="lang lang-en">All animal-derived products</span></span>
+          <span class="type-tag tag-processed">🥫 <span class="lang lang-th">อาหารแปรรูปและเครื่องดื่ม</span><span class="lang lang-en">Processed foods &amp; beverages</span></span>
+          <span class="type-tag tag-agro">🏭 <span class="lang lang-th">ไม้ เส้นใย ปุ๋ย</span><span class="lang lang-en">Timber, fibre, fertiliser</span></span>
+        </div>
+        <div class="outcomes">
+          <div class="outcome outcome-stop">
+            <div class="outcome-icon">🚫</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ห้ามนำเข้า — ห้ามส่งมอบ</span><span class="lang lang-en">PROHIBITED — Do not ship</span></div>
+              <div class="outcome-text"><span class="lang lang-th">สินค้าไม่สามารถนำเข้าได้ไม่ว่ากรณีใด ตัวอย่าง: พืชมีชีวิตบางชนิดที่ไม่อยู่ในบัญชีอนุญาต เนื้อดิบบางชนิด ดินที่ยังไม่ผ่านการบำบัด และเมล็ดพันธุ์บางชนิด</span><span class="lang lang-en">Product cannot be imported under any circumstances. Examples: certain live plants not on approved lists, some raw meats, untreated soil, certain seeds.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-warn">
+            <div class="outcome-icon">📄</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ต้องมีใบอนุญาตนำเข้าด้านชีวภาพ — ยื่นขอก่อนส่งมอบ</span><span class="lang lang-en">BIOSECURITY IMPORT PERMIT REQUIRED — Apply before shipment</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ยื่นขอผ่าน BICON ก่อนสินค้าออกจากประเทศไทย ประเภทมาตรฐาน (Cat 1): ประมาณ 20 วันทำการ ประเภทไม่มาตรฐาน (Cat 2–5): สูงสุด 40 วันทำการ มีค่าธรรมเนียม จำเป็นสำหรับ: เมล็ดพันธุ์เพาะปลูก วัตถุดิบอาหารสัตว์ ผลิตผลสดบางชนิด วัสดุวิจัย และปุ๋ย</span><span class="lang lang-en">Apply via BICON before cargo leaves Thailand. Standard Cat 1: ~20 business days. Non-standard Cat 2–5: up to 40 business days. Fee applies. Required for: seeds for planting, stockfeed ingredients, some fresh produce, research material, fertilisers.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-warn">
+            <div class="outcome-icon">💊</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ต้องผ่านการกำจัดศัตรูพืช — การรมยา ฉายรังสี หรือความร้อน</span><span class="lang lang-en">TREATMENT REQUIRED — Fumigation, irradiation, or heat treatment</span></div>
+              <div class="outcome-text"><span class="lang lang-th">จัดการบำบัดก่อนส่งออกในประเทศไทย หรือบำบัดเมื่อมาถึงในออสเตรเลีย จำเป็นสำหรับ: บรรจุภัณฑ์ไม้บางชนิด (ISPM 15) ผลิตผลอบแห้งบางชนิด ธัญพืชที่ยังไม่แปรรูป และไม้ตัดดอกบางชนิด ต้องใช้ผู้ให้บริการที่ DAFF รับรองเท่านั้น</span><span class="lang lang-en">Arrange pre-shipment treatment in Thailand OR on-arrival treatment in Australia. Required for: some wooden packaging (ISPM 15), certain dried produce, unprocessed grains, some cut flowers. DAFF-approved providers only.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-yes">
+            <div class="outcome-icon">🌿</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ต้องมีใบรับรองสุขอนามัยพืช — จำเป็นสำหรับสินค้าพืชเกือบทั้งหมด</span><span class="lang lang-en">PHYTOSANITARY CERTIFICATE REQUIRED — Likely for all plant products</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ขอใบรับรองสุขอนามัยพืชอิเล็กทรอนิกส์ (ePhyto) จากกรมวิชาการเกษตร (DOA) หรือ ACFS ก่อนสินค้าออกจากไทย ไทยเชื่อมต่อกับระบบ IPPC ePhyto Hub — DAFF ยอมรับ ePhyto แบบดิจิทัล จำเป็นสำหรับผลิตผลสด เครื่องดื่มจากพืช ธัญพืช และไม้</span><span class="lang lang-en">Obtain ePhyto from Thailand's Department of Agriculture (DOA) or ACFS before cargo departs. Thailand is connected to the IPPC ePhyto Hub — DAFF accepts digital ePhytos. Required for fresh produce, plant-derived beverages, grains, timber.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cat-note" data-cat="fresh">
+          🌿 <span class="lang lang-th"><strong>ผลิตผลสด:</strong> ePhyto (ใบรับรองสุขอนามัยพืช) เป็นข้อบังคับสำหรับผลไม้และผักสดทุกชนิด ตรวจสอบเงื่อนไขการบำบัดใน BICON — บางสินค้าต้องรมยาหรือบำบัดด้วยความเย็น อาจต้องมีใบอนุญาตนำเข้าด้านชีวภาพสำหรับผลิตผลสดบางชนิด (เช่น ผลไม้เขตร้อนบางชนิด) ควรตรวจ BICON ซ้ำก่อนการส่งมอบ<em>ทุกครั้ง</em>เนื่องจากเงื่อนไขอาจเปลี่ยนแปลง</span><span class="lang lang-en"><strong>Fresh Produce:</strong> ePhyto (phytosanitary certificate) is mandatory for all fresh fruit &amp; vegetables. Check BICON for any treatment requirements — some products require fumigation or cold treatment. Biosecurity Import Permit is required for certain fresh produce (e.g., some tropical fruits). Re-check BICON before <em>every</em> shipment as approved conditions change.</span>
+        </div>
+        <div class="cat-note" data-cat="beverage">
+          🥤 <span class="lang lang-th"><strong>เครื่องดื่มจากพืช:</strong> น้ำมะพร้าว น้ำผลไม้ และเครื่องดื่มจากพืชที่บรรจุปิดสนิทเชิงพาณิชย์โดยทั่วไปอนุญาตโดยไม่ต้องมีใบอนุญาตนำเข้าด้านชีวภาพ แต่ยังคงต้องมี ePhyto สำหรับเครื่องดื่มดิบ/ไม่ผ่านการพาสเจอไรซ์ต้องวางแผนระบบควบคุมอุณหภูมิ</span><span class="lang lang-en"><strong>Plant Beverages:</strong> Commercially sealed coconut water, juices, and plant drinks are generally permitted without a biosecurity import permit. An ePhyto is still required. Cold-chain logistics must be planned for raw/unpasteurised beverages.</span>
+        </div>
+        <div class="cat-note" data-cat="processed">
+          🥫 <span class="lang lang-th"><strong>อาหารแปรรูป:</strong> อาหารแปรรูปบรรจุภัณฑ์ส่วนใหญ่ไม่ต้องมีใบอนุญาตนำเข้าด้านชีวภาพผ่าน BICON แต่ยังคงต้องผ่านเกณฑ์ความปลอดภัยด้านอาหาร IFIS และต้องมีฉลากตามมาตรฐาน FSANZ ก่อนสินค้ามาถึง</span><span class="lang lang-en"><strong>Processed Food:</strong> Most packaged processed foods do not require a biosecurity import permit via BICON, but must still clear IFIS food safety requirements. FSANZ label compliance is mandatory before goods arrive.</span>
+        </div>
+        <div class="cat-note" data-cat="animal">
+          🥩 <span class="lang lang-th"><strong>ผลิตภัณฑ์จากสัตว์:</strong> เนื้อสด/แช่เย็นจากไทยส่วนใหญ่ไม่อนุญาตนำเข้าสู่ออสเตรเลีย เนื้อสัตว์ปีกปรุงสุกแช่แข็งอาจอนุญาตได้ — ตรวจ BICON อย่างละเอียด อาหารทะเลต้องมีเงื่อนไขด้านชีวภาพเฉพาะชนิด สินค้าที่มีแหล่งกำเนิดจากสัตว์ส่วนใหญ่ต้องผ่านการอนุมัติการวิเคราะห์ความเสี่ยงนำเข้า (Import Risk Analysis)</span><span class="lang lang-en"><strong>Animal Products:</strong> Most Thai fresh/chilled meat is NOT permitted for import into Australia. Frozen cooked poultry may be permitted — check BICON carefully. Seafood requires species-specific biosecurity conditions. Import Risk Analysis approval is required for most animal-origin categories.</span>
+        </div>
+        <div class="cat-note" data-cat="grain">
+          🌾 <span class="lang lang-th"><strong>เมล็ดพันธุ์ ธัญพืช และอาหารสัตว์:</strong> <strong>จำเป็นต้องมี</strong>ใบอนุญาตนำเข้าด้านชีวภาพสำหรับเมล็ดพันธุ์เพาะปลูก วัตถุดิบอาหารสัตว์ และธัญพืชที่ยังไม่แปรรูป ควรยื่นขอล่วงหน้า — เผื่อเวลา 20–40 วันทำการ</span><span class="lang lang-en"><strong>Seeds, Grains &amp; Stockfeed:</strong> A Biosecurity Import Permit is <strong>required</strong> for seeds for planting, stockfeed ingredients, and unprocessed grains. Apply well in advance — allow 20–40 business days.</span>
+        </div>
+        <div class="cat-note" data-cat="agro">
+          🌱 <span class="lang lang-th"><strong>เกษตรอุตสาหกรรม (พืชมีชีวิต ไม้ ปุ๋ย):</strong> ต้องมีใบอนุญาตนำเข้าสำหรับพืชมีชีวิต (และต้องกักกันหลังนำเข้า) ปุ๋ย และผลิตภัณฑ์ไม้บางชนิด วัสดุบรรจุภัณฑ์ไม้ทุกชนิดต้องมีเครื่องหมายการบำบัดด้วยความร้อน ISPM 15</span><span class="lang lang-en"><strong>Agro-Industrial (Live Plants, Timber, Fertiliser):</strong> Import permit is required for live plants (also need post-entry quarantine), fertilisers, and some timber products. ISPM 15 heat-treatment mark is required on all wood packaging materials.</span>
+        </div>
+        <div class="cat-note" data-cat="supplement">
+          💊 <span class="lang lang-th"><strong>สมุนไพรและผลิตภัณฑ์เสริมอาหาร:</strong> TGA เป็นผู้กำกับสินค้าเหล่านี้ — ไม่อยู่ภายใต้กระบวนการด้านชีวภาพของ BICON/DAFF สินค้าต้องขึ้นทะเบียนหรือจดทะเบียนในบัญชี ARTG ก่อนนำเข้า เป็นคนละเส้นทางกำกับแยกจากอาหารโดยสิ้นเชิง</span><span class="lang lang-en"><strong>Herbal &amp; Supplements:</strong> TGA regulates these products — they are NOT subject to BICON/DAFF biosecurity process in the same way. The product must be listed or registered on the ARTG before importation. This is a completely separate regulatory pathway from food.</span>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://bicon.agriculture.gov.au" target="_blank" rel="noopener">🔍 BICON System</a>
+          <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/online-services/bicon/bicon-permit" target="_blank" rel="noopener">📄 BICON Import Permits</a>
+          <a class="link-chip link-chip-warn" href="https://e-phyto.doa.go.th" target="_blank" rel="noopener">🌿 Thai DOA ePhyto Portal</a>
+          <a class="link-chip link-chip-warn" href="https://www.acfs.go.th" target="_blank" rel="noopener">🇹🇭 ACFS Thailand</a>
+          <a class="link-chip" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products" target="_blank" rel="noopener">🌾 DAFF Plant Products Import</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 2 -->
+    <div class="tree-node" id="node-2">
+      <div class="node-header" onclick="toggleNode('node-2')">
+        <div class="node-number">2</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">กำหนดเส้นทางกำกับสินค้าของท่าน</span><span class="lang lang-en">Determine Your Product's Regulatory Pathway</span></div>
+          <div class="node-agency"><span class="lang lang-th">DAFF / TGA / ABF — ขึ้นอยู่กับหมวดสินค้า</span><span class="lang lang-en">DAFF / TGA / ABF — depends on product category</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">สินค้าแต่ละหมวดอยู่ภายใต้การกำกับของหน่วยงานที่ต่างกัน การระบุเส้นทางที่ถูกต้องตั้งแต่เนิ่นๆจะช่วยป้องกันความล่าช้าที่มีค่าใช้จ่ายสูง บางสินค้าอยู่ภายใต้หลายหน่วยงานพร้อมกัน</span><span class="lang lang-en">Different product categories are regulated by different agencies. Identifying the correct pathway early prevents costly delays. Some products fall under multiple agencies simultaneously.</span></p>
+        <table class="data-table">
+          <thead><tr><th><span class="lang lang-th">หมวดสินค้า</span><span class="lang lang-en">Product Category</span></th><th><span class="lang lang-th">หน่วยงานกำกับหลัก</span><span class="lang lang-en">Primary Regulator</span></th><th><span class="lang lang-th">ข้อกำหนดสำคัญ</span><span class="lang lang-en">Key Requirement</span></th><th><span class="lang lang-th">เว็บท่า</span><span class="lang lang-en">Portal</span></th></tr></thead>
+          <tbody>
+            <tr data-cat="fresh"><td>🌿 <span class="lang lang-th">ผลไม้และผักสด</span><span class="lang lang-en">Fresh fruit &amp; vegetables</span></td><td><span class="lang lang-th">DAFF (ชีวภาพ + อาหาร)</span><span class="lang lang-en">DAFF (biosecurity + food)</span></td><td><span class="lang lang-th">ePhyto + เงื่อนไข BICON, ความปลอดภัยอาหาร IFIS</span><span class="lang lang-en">ePhyto + BICON conditions, IFIS food safety</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/food-drink-supplements" target="_blank" rel="noopener">DAFF Plant Food</a></td></tr>
+            <tr data-cat="beverage"><td>🥤 <span class="lang lang-th">เครื่องดื่มจากพืช (น้ำผลไม้ น้ำมะพร้าว)</span><span class="lang lang-en">Plant beverages (juice, coconut water)</span></td><td><span class="lang lang-th">DAFF (IFIS)</span><span class="lang lang-en">DAFF (IFIS)</span></td><td><span class="lang lang-th">ตรวจ BICON, ฉลากอาหาร, ePhyto</span><span class="lang lang-en">BICON check, food label, ePhyto</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food" target="_blank" rel="noopener">DAFF Imported Food</a></td></tr>
+            <tr data-cat="processed"><td>🥫 <span class="lang lang-th">อาหารแปรรูป/บรรจุภัณฑ์</span><span class="lang lang-en">Processed/packaged food</span></td><td><span class="lang lang-th">DAFF (IFIS) + FSANZ</span><span class="lang lang-en">DAFF (IFIS) + FSANZ</span></td><td><span class="lang lang-th">ฉลากตาม FSANZ, การตรวจ IFIS</span><span class="lang lang-en">FSANZ label compliance, IFIS inspection</span></td><td><a href="https://www.foodstandards.gov.au" target="_blank" rel="noopener">FSANZ</a></td></tr>
+            <tr data-cat="animal"><td>🥩 <span class="lang lang-th">เนื้อสด/แช่แข็ง</span><span class="lang lang-en">Fresh/frozen meat</span></td><td><span class="lang lang-th">DAFF (ชีวภาพเข้มงวด)</span><span class="lang lang-en">DAFF (strict biosecurity)</span></td><td><span class="lang lang-th">ต้องอนุมัติ Import Risk Analysis — เนื้อสดจากไทยส่วนใหญ่ไม่อนุญาต</span><span class="lang lang-en">Import Risk Analysis approval required — most Thai fresh meat NOT permitted</span></td><td><a href="https://bicon.agriculture.gov.au" target="_blank" rel="noopener">BICON</a></td></tr>
+            <tr data-cat="animal"><td>🐟 <span class="lang lang-th">อาหารทะเลและสัตว์น้ำ</span><span class="lang lang-en">Seafood &amp; aquatic products</span></td><td><span class="lang lang-th">DAFF (นำเข้าสินค้าชีวภาพ)</span><span class="lang lang-en">DAFF Biological Imports</span></td><td><span class="lang lang-th">ใบอนุญาตเฉพาะชนิด, ePhyto/ใบรับรองสุขอนามัย</span><span class="lang lang-en">Species-specific permit, ePhyto/health cert</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/biological" target="_blank" rel="noopener">DAFF Biological</a></td></tr>
+            <tr data-cat="animal"><td>🧀 <span class="lang lang-th">ผลิตภัณฑ์นม</span><span class="lang lang-en">Dairy products</span></td><td><span class="lang lang-th">DAFF (Import Risk Review 2024)</span><span class="lang lang-en">DAFF (Import Risk Review 2024)</span></td><td><span class="lang lang-th">อยู่ระหว่างทบทวน — คาดว่าจะมีเงื่อนไขใหม่ ควรตรวจ DAFF ก่อนนำเข้า</span><span class="lang lang-en">Currently under review — new conditions expected. Check DAFF before importing.</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/biological" target="_blank" rel="noopener">DAFF Dairy IRR</a></td></tr>
+            <tr data-cat="grain"><td>🌾 <span class="lang lang-th">เมล็ดพันธุ์ ธัญพืช อาหารสัตว์</span><span class="lang lang-en">Seeds, grains &amp; stockfeed</span></td><td><span class="lang lang-th">DAFF (ชีวภาพพืช)</span><span class="lang lang-en">DAFF Plant Biosecurity</span></td><td><span class="lang lang-th">ต้องมีใบอนุญาตนำเข้า, เงื่อนไข BICON, การประเมินความเสี่ยงวัชพืช</span><span class="lang lang-en">Import permit REQUIRED, BICON conditions, weed risk assessment</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/stockfeed-supplements" target="_blank" rel="noopener">DAFF Stockfeed</a></td></tr>
+            <tr data-cat="agro"><td>🌱 <span class="lang lang-th">พืชมีชีวิตและต้นกล้า</span><span class="lang lang-en">Live plants &amp; nursery stock</span></td><td><span class="lang lang-th">DAFF (ชีวภาพพืช)</span><span class="lang lang-en">DAFF Plant Biosecurity</span></td><td><span class="lang lang-th">ใบอนุญาตนำเข้า + กักกันหลังนำเข้า (PEQ) ที่สถานที่ AQIS</span><span class="lang lang-en">Import permit + post-entry quarantine (PEQ) at AQIS facility</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/live-plants" target="_blank" rel="noopener">DAFF Live Plants</a></td></tr>
+            <tr data-cat="agro"><td>🪵 <span class="lang lang-th">ไม้และไม้ไผ่</span><span class="lang lang-en">Timber &amp; bamboo</span></td><td><span class="lang lang-th">DAFF (ชีวภาพพืช)</span><span class="lang lang-en">DAFF Plant Biosecurity</span></td><td><span class="lang lang-th">การบำบัดด้วยความร้อน/การรมยา; ISPM 15 สำหรับบรรจุภัณฑ์; อาจต้องมีใบอนุญาต</span><span class="lang lang-en">Heat treatment / fumigation; ISPM 15 for packaging; possible permit</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/timber" target="_blank" rel="noopener">DAFF Timber</a></td></tr>
+            <tr data-cat="agro"><td>🌿 <span class="lang lang-th">ปุ๋ยและสารปรับปรุงดิน</span><span class="lang lang-en">Fertiliser &amp; soil conditioner</span></td><td><span class="lang lang-th">DAFF (ชีวภาพพืช)</span><span class="lang lang-en">DAFF Plant Biosecurity</span></td><td><span class="lang lang-th">ต้องมีใบอนุญาตนำเข้า; ความเสี่ยงเมล็ดวัชพืช</span><span class="lang lang-en">Import permit REQUIRED; weed seed risk</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/stockfeed-supplements" target="_blank" rel="noopener">DAFF Fertiliser</a></td></tr>
+            <tr data-cat="supplement"><td>💊 <span class="lang lang-th">สมุนไพรและผลิตภัณฑ์เสริมอาหาร</span><span class="lang lang-en">Herbal &amp; therapeutic products</span></td><td><span class="lang lang-th">TGA (องค์กรกำกับผลิตภัณฑ์เสริมอาหาร)</span><span class="lang lang-en">TGA (Therapeutic Goods Administration)</span></td><td><span class="lang lang-th">ต้องขึ้นทะเบียน/จดทะเบียนใน ARTG ก่อนนำเข้า; แยกจากกฎหมายอาหาร</span><span class="lang lang-en">Must be listed/registered on ARTG before importation; separate to food law</span></td><td><a href="https://www.tga.gov.au/how-we-regulate/products/medicines-vaccines-biologicals-and-medical-devices-we-regulate/listed-and-registered-complementary-medicines" target="_blank" rel="noopener">TGA ARTG</a></td></tr>
+          </tbody>
+        </table>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.agriculture.gov.au/biosecurity-trade/import" target="_blank" rel="noopener">📋 DAFF Import Overview</a>
+          <a class="link-chip link-chip-blue" href="https://www.tga.gov.au" target="_blank" rel="noopener">💊 TGA (Therapeutic Goods)</a>
+          <a class="link-chip link-chip-warn" href="https://www.foodstandards.gov.au" target="_blank" rel="noopener">🍎 FSANZ Food Standards</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 3 -->
+    <div class="tree-node" id="node-3">
+      <div class="node-header" onclick="toggleNode('node-3')">
+        <div class="node-number">3</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">ความปลอดภัยด้านอาหาร: จำแนกสินค้าภายใต้ IFIS</span><span class="lang lang-en">Food Safety: Classify Your Product Under IFIS</span></div>
+          <div class="node-agency"><span class="lang lang-th">DAFF — โครงการตรวจสอบอาหารนำเข้า (IFIS)</span><span class="lang lang-en">DAFF — Imported Food Inspection Scheme (IFIS)</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">อาหารนำเข้าเพื่อการบริโภคของมนุษย์ทุกชนิดจะถูกจำแนกภายใต้โครงการตรวจสอบอาหารนำเข้า (IFIS) การจำแนกนี้กำหนดอัตราการตรวจ ข้อกำหนดด้านเอกสาร และการต้องมีใบรับรองการจัดการความปลอดภัยอาหาร (FSMC) หรือไม่ สินค้าเกษตรอุตสาหกรรมที่มิใช่อาหารข้ามขั้นนี้ได้</span><span class="lang lang-en">All imported food for human consumption is classified under the Imported Food Inspection Scheme (IFIS). The classification determines your inspection rate, documentation requirements, and whether a Food Safety Management Certificate (FSMC) is needed. Non-food agro-industrial products skip this step.</span></p>
+        <div class="outcomes">
+          <div class="outcome outcome-stop">
+            <div class="outcome-icon">🔴</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">อาหารความเสี่ยง — ตรวจ 100% กักไว้จนกว่าผลจะออก</span><span class="lang lang-en">RISK FOOD — 100% inspection rate, held until results released</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ตัวอย่าง: หอยดิบ นมไม่ผ่านการพาสเจอไรซ์ ถั่วบางชนิด (อะฟลาทอกซิน) อาหารพร้อมรับประทานบางชนิด เมื่อผ่านติดต่อกัน 5 ครั้ง: ลดเหลือ 1 ใน 4 เมื่อครบ 20 ครั้ง: ลดเหลือ 1 ใน 20 หากตกครั้งใด → กลับสู่ 100%</span><span class="lang lang-en">Examples: raw shellfish, unpasteurised dairy, some nuts (aflatoxin), certain ready-to-eat foods. After 5 consecutive passes: drops to 1-in-4. After 20: drops to 1-in-20. Any failure → back to 100%.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-warn">
+            <div class="outcome-icon">🟡</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">การเฝ้าระวังเชิงรุก — ตรวจ 10% ตามประเทศต้นทาง</span><span class="lang lang-en">ACTIVE SURVEILLANCE — 10% inspection rate, by supplying country</span></div>
+              <div class="outcome-text"><span class="lang lang-th">อาหารความเสี่ยงปานกลางที่ต้องการข้อมูลเพิ่มเติมเพื่อจัดชั้นถาวร ตัวอย่าง: สมุนไพรอบแห้งบางชนิด น้ำผลไม้บางชนิดที่มีประวัติการปนเปื้อน</span><span class="lang lang-en">Moderate-risk foods needing more data for permanent classification. Examples: certain dried herbs, some fruit juices with known contamination history.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-yes">
+            <div class="outcome-icon">🟢</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">การเฝ้าระวัง (สุ่ม) — ตรวจ 5%</span><span class="lang lang-en">SURVEILLANCE (RANDOM) — 5% inspection rate</span></div>
+              <div class="outcome-text"><span class="lang lang-th">อาหารความเสี่ยงต่ำ อาหารจากพืช เครื่องดื่ม และอาหารแปรรูปบรรจุภัณฑ์เชิงพาณิชย์ส่วนใหญ่ มีการตรวจเสมือนจริงผ่าน Microsoft Teams สำหรับตรวจฉลาก/ด้วยสายตา ตัวอย่าง: น้ำมะพร้าว (ไม่มีนม) ชาบรรจุ น้ำผลไม้ ผลไม้อบแห้ง และเส้นก๋วยเตี๋ยว</span><span class="lang lang-en">Low-risk foods. Most commercially packaged plant foods, beverages, processed foods. Virtual inspections available via Microsoft Teams for label/visual checks. Examples: coconut water (no milk), packaged teas, juices, dried fruit, noodles.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="info-box info-box-blue" style="margin-top: var(--space-3);">
+          <strong><span class="lang lang-th">📜 สินค้าของท่านต้องมีใบรับรองการจัดการความปลอดภัยอาหาร (FSMC) หรือไม่?</span><span class="lang lang-en">📜 Does your product need a Food Safety Management Certificate (FSMC)?</span></strong>
+          <span class="lang lang-th">เฉพาะสินค้าที่ระบุใน Imported Food Control Order 2019 (IFCO) เท่านั้นที่ต้องมี FSMC ควรตรวจบัญชี IFCO ปัจจุบันอย่างละเอียด — เบอร์รี่ (สด/แช่แข็ง) และเมล็ดทับทิมจะต้องมี FSMC ตั้งแต่ปี 2027 อาหารแปรรูป/บรรจุภัณฑ์มาตรฐานส่วนใหญ่ขณะนี้ยังไม่ต้องมี FSMC</span><span class="lang lang-en">Only products listed in the Imported Food Control Order 2019 (IFCO) require an FSMC. Check the current IFCO list carefully — berries (fresh/frozen) and pomegranate arils will require FSMCs from 2027. Most standard processed/packaged foods currently do not require FSMCs.</span>
+          <div class="links-row">
+            <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/certification/safety-management-certificates" target="_blank" rel="noopener">📜 FSMC Information — DAFF</a>
+            <a class="link-chip link-chip-warn" href="https://www.legislation.gov.au/Series/F2019L01233" target="_blank" rel="noopener">⚖️ IFCO 2019 — Legislation</a>
+            <a class="link-chip" href="https://www.jas-anz.org" target="_blank" rel="noopener">✅ JAS-ANZ Accredited Bodies</a>
+          </div>
+        </div>
+
+        <div class="cat-note" data-cat="fresh">
+          🌿 <span class="lang lang-th"><strong>ผลไม้และผักสด:</strong> โดยทั่วไปจัดเป็น <strong>การเฝ้าระวัง (5%)</strong> แบบสุ่ม อย่างไรก็ตาม ผลิตผลสดบางชนิดที่มีประวัติการปนเปื้อน (เช่น เบอร์รี่บางชนิด) อาจถูกยกระดับเป็นอาหารความเสี่ยง (100%) ควรยืนยันการจำแนก IFIS ปัจจุบันกับตัวแทนออกของหรือบัญชีอาหาร IFIS ของ DAFF เสมอ</span><span class="lang lang-en"><strong>Fresh Fruit &amp; Vegetables:</strong> Typically classified as <strong>Surveillance (5%)</strong> random inspection. However, some fresh produce with a known contamination history (e.g., certain berries) may be elevated to Risk Food (100%). Always confirm current IFIS classification with your customs broker or on DAFF's IFIS food list.</span>
+        </div>
+        <div class="cat-note" data-cat="beverage">
+          🥤 <span class="lang lang-th"><strong>เครื่องดื่มจากพืช (น้ำมะพร้าว น้ำผลไม้):</strong> น้ำมะพร้าวเชิงพาณิชย์และน้ำผลไม้จากพืชส่วนใหญ่ = <strong>การเฝ้าระวัง (5%)</strong> มีการตรวจเสมือนจริงผ่าน Microsoft Teams สำหรับตรวจฉลากและด้วยสายตา สินค้าดิบ/ไม่ผ่านการพาสเจอไรซ์จะถูกทดสอบเชื้อ Salmonella ที่เข้มงวดขึ้นหากถูกส่งตรวจ</span><span class="lang lang-en"><strong>Plant Beverages (Coconut Water, Juices):</strong> Commercial coconut water and most plant-based juices = <strong>Surveillance (5%)</strong>. Virtual inspection via Microsoft Teams is available for label and visual checks. Raw/unpasteurised products face stricter Salmonella testing if referred.</span>
+        </div>
+        <div class="cat-note" data-cat="processed">
+          🥫 <span class="lang lang-th"><strong>อาหารแปรรูปและบรรจุภัณฑ์:</strong> ส่วนใหญ่อยู่ในกลุ่ม <strong>การเฝ้าระวัง (5%)</strong> สินค้าที่มีประวัติการปนเปื้อน (เช่น ถั่วบางชนิดที่มีความเสี่ยงอะฟลาทอกซิน) อาจเป็นอาหารความเสี่ยงที่ 100% ควรตรวจบัญชี IFCO ปัจจุบันสำหรับข้อกำหนด FSMC — เบอร์รี่และเมล็ดทับทิมจะต้องมี FSMC ตั้งแต่ปี 2027</span><span class="lang lang-en"><strong>Processed &amp; Packaged Food:</strong> Most fall under <strong>Surveillance (5%)</strong>. Products with a contamination history (e.g., certain nuts with aflatoxin risk) may be Risk Food at 100%. Check the current IFCO list for FSMC requirements — berries and pomegranate arils will require FSMCs from 2027.</span>
+        </div>
+        <div class="cat-note" data-cat="animal">
+          🐟 <span class="lang lang-th"><strong>ผลิตภัณฑ์จากสัตว์และอาหารทะเล:</strong> หอยดิบ = <strong>อาหารความเสี่ยง (100%)</strong> นมไม่ผ่านการพาสเจอไรซ์ = อาหารความเสี่ยง อาหารทะเลปรุงสุก/แปรรูปและเนื้อแช่แข็งส่วนใหญ่ = การเฝ้าระวัง ควรตรวจบัญชีการจัดชั้นความเสี่ยงอาหารนำเข้าของ DAFF สำหรับสินค้าเฉพาะของท่าน</span><span class="lang lang-en"><strong>Animal Products &amp; Seafood:</strong> Raw shellfish = <strong>Risk Food (100%)</strong>. Unpasteurised dairy = Risk Food. Most cooked/processed seafood and frozen meats = Surveillance. Check the DAFF Imported Food Risk Classification list for your specific product.</span>
+        </div>
+        <div class="cat-note" data-cat="grain">
+          🌾 <span class="lang lang-th"><strong>เมล็ดพันธุ์และธัญพืช (เพื่อการบริโภค):</strong> อาหารธัญพืชแปรรูป (เส้นก๋วยเตี๋ยว ข้าว ผลิตภัณฑ์จากแป้ง) = โดยทั่วไป <strong>การเฝ้าระวัง (5%)</strong> ธัญพืชที่ยังไม่แปรรูปสำหรับการบริโภคของมนุษย์ — ควรตรวจการจำแนก IFIS สินค้าอาหารสัตว์ข้ามขั้น IFIS (มิใช่เพื่อการบริโภคของมนุษย์)</span><span class="lang lang-en"><strong>Seeds &amp; Grains (for food use):</strong> Processed grain foods (noodles, rice, flour-based products) = typically <strong>Surveillance (5%)</strong>. Unprocessed grains intended for human consumption — check IFIS classification. Stockfeed products skip IFIS (not for human consumption).</span>
+        </div>
+        <div class="cat-note" data-cat="agro">
+          🌱 <span class="lang lang-th"><strong>สินค้าเกษตรอุตสาหกรรม:</strong> สินค้าเกษตรอุตสาหกรรมที่มิใช่อาหาร (ไม้ ปุ๋ย พืชมีชีวิต) <strong>ไม่อยู่ภายใต้ IFIS</strong> — ข้ามขั้นนี้ได้ อยู่ภายใต้เงื่อนไขการนำเข้าด้านชีวภาพของ DAFF เท่านั้น</span><span class="lang lang-en"><strong>Agro-Industrial Products:</strong> Non-food agro-industrial products (timber, fertiliser, live plants) are <strong>NOT subject to IFIS</strong> — skip this step. They are regulated solely under DAFF biosecurity import conditions.</span>
+        </div>
+        <div class="cat-note" data-cat="supplement">
+          💊 <span class="lang lang-th"><strong>สมุนไพรและผลิตภัณฑ์เสริมอาหาร:</strong> สินค้าภายใต้การกำกับของ TGA <strong>ไม่อยู่ภายใต้ IFIS</strong> — ข้ามขั้นนี้ทั้งหมด เส้นทางกำกับคือการขึ้นทะเบียน/จดทะเบียนใน TGA ARTG กฎเกณฑ์การติดฉลากแบบอาหารไม่ใช้กับผลิตภัณฑ์เสริมอาหารที่ขึ้นทะเบียน</span><span class="lang lang-en"><strong>Herbal &amp; Therapeutic Products:</strong> TGA-regulated products are <strong>NOT subject to IFIS</strong> — skip this step entirely. Regulatory pathway is through TGA ARTG listing/registration. Food-style labelling rules do not apply to listed therapeutic goods.</span>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/inspection-testing" target="_blank" rel="noopener">🔬 IFIS Inspection &amp; Testing</a>
+          <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food" target="_blank" rel="noopener">🍎 Imported Food — DAFF</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 4 -->
+    <div class="tree-node" id="node-4">
+      <div class="node-header" onclick="toggleNode('node-4')">
+        <div class="node-number">4</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">จดทะเบียนเป็นผู้นำเข้า / ว่าจ้างตัวแทนออกของที่มีใบอนุญาต</span><span class="lang lang-en">Register as Importer / Engage a Licensed Customs Broker</span></div>
+          <div class="node-agency"><span class="lang lang-th">ABF – กองกำลังพิทักษ์ชายแดนออสเตรเลีย | ABR – ทะเบียนธุรกิจออสเตรเลีย</span><span class="lang lang-en">ABF – Australian Border Force | ABR – Australian Business Register</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">การจดทะเบียนบริษัทออสเตรเลียเต็มรูปแบบไม่ใช่ข้อบังคับสำหรับการนำเข้า อย่างไรก็ดี ท่านจำเป็นต้องมีเลขทะเบียนธุรกิจออสเตรเลีย (ABN) และรหัสประจำตัวลูกค้าศุลกากร (Customs Client Identifier) ขอแนะนำอย่างยิ่งให้ว่าจ้างตัวแทนออกของที่มีใบอนุญาตสำหรับผู้นำเข้าครั้งแรกทุกราย</span><span class="lang lang-en">A full Australian company registration is NOT mandatory for importing. However, you need an Australian Business Number (ABN) and a Customs Client Identifier. Engaging a licensed customs broker is strongly recommended for all first-time importers.</span></p>
+        <div class="outcomes">
+          <div class="outcome outcome-info">
+            <div class="outcome-icon">🏢</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ทางเลือก A — จดทะเบียนเป็นผู้นำเข้าต่างชาติ (ไม่ต้องมีบริษัทออสเตรเลีย)</span><span class="lang lang-en">OPTION A — Register as foreign importer (no Australian company needed)</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ขอ ABN สำหรับนิติบุคคลต่างชาติได้ฟรีผ่าน abr.business.gov.au จดทะเบียน Customs Client ID ผ่าน ABF ใช้บริการที่อยู่ในออสเตรเลียเพื่อการปฏิบัติด้านฉลากอาหาร เหมาะสำหรับ: การขนส่งเป็นครั้งคราว การนำเข้านำร่อง/ทดสอบ</span><span class="lang lang-en">Free ABN as foreign entity via abr.business.gov.au. Register Customs Client ID via ABF. Use an Australian address service for food label compliance. Best for: occasional shipments, pilot/test imports.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-yes">
+            <div class="outcome-icon">🤝</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ทางเลือก B — ว่าจ้างตัวแทนออกของที่มีใบอนุญาต (แนะนำอย่างยิ่ง)</span><span class="lang lang-en">OPTION B — Engage a Licensed Customs Broker (STRONGLY RECOMMENDED)</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ตัวแทนที่ได้รับใบอนุญาตจาก ABF ดำเนินการ: ยื่น FID การส่งต่อ DAFF สิทธิพิเศษทางภาษี TAFTA และประสานงานเอกสารด้านชีวภาพ ค่าธรรมเนียมโดยทั่วไป: AUD $200–600/การขนส่ง ค่าปรับกรณีสำแดงข้อมูลผิด: สูงสุด AUD $12,600 — ตัวแทนมีประกันความรับผิดทางวิชาชีพ</span><span class="lang lang-en">ABF-licensed broker handles: FID lodgement, DAFF referrals, TAFTA duty preference, biosecurity documentation coordination. Typical fee: AUD $200–600/shipment. Incorrect declaration penalty: up to AUD $12,600 — broker provides professional indemnity protection.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-info">
+            <div class="outcome-icon">🏗️</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ทางเลือก C — จดทะเบียนบริษัท Pty Ltd ของออสเตรเลีย (สำหรับธุรกิจต่อเนื่อง)</span><span class="lang lang-en">OPTION C — Register Australian Pty Ltd (for ongoing business)</span></div>
+              <div class="outcome-text"><span class="lang lang-th">จดทะเบียนผ่าน ASIC: ประมาณ AUD $538 จำเป็นสำหรับ: บัญชีธนาคารออสเตรเลีย การเช่าคลังสินค้าท้องถิ่น สถานะผู้นำเข้าที่ได้รับการรับรองจาก DAFF และการมีตัวตนในตลาดระยะยาว แนะนำหากนำเข้าเกิน AUD $100K/ปี</span><span class="lang lang-en">Register via ASIC: ~AUD $538. Required for: Australian bank account, local warehouse lease, DAFF-accredited importer status, long-term market presence. Recommended if importing more than AUD $100K/year.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://abr.business.gov.au" target="_blank" rel="noopener">🔑 Get an ABN (Free)</a>
+          <a class="link-chip link-chip-blue" href="https://www.abf.gov.au/help-and-support/ics/integrated-cargo-system-(ics)" target="_blank" rel="noopener">📦 ABF Integrated Cargo System</a>
+          <a class="link-chip link-chip-blue" href="https://www.abf.gov.au/licensing/brokers/brokerages" target="_blank" rel="noopener">🤝 ABF Licensed Brokers Directory</a>
+          <a class="link-chip link-chip-warn" href="https://asic.gov.au/for-business/registering-a-company/" target="_blank" rel="noopener">🏢 ASIC Company Registration</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 5 -->
+    <div class="tree-node" id="node-5">
+      <div class="node-header" onclick="toggleNode('node-5')">
+        <div class="node-number">5</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">ขอใช้อัตราอากรขาเข้าพิเศษ TAFTA (ความตกลงการค้าเสรีไทย–ออสเตรเลีย)</span><span class="lang lang-en">Apply TAFTA Preferential Duty Rate (Thailand–Australia FTA)</span></div>
+          <div class="node-agency"><span class="lang lang-th">ABF – กองกำลังพิทักษ์ชายแดนออสเตรเลีย / กรมศุลกากรไทย</span><span class="lang lang-en">ABF – Australian Border Force / Thai Customs Department</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">ภายใต้ความตกลงการค้าเสรีไทย–ออสเตรเลีย (TAFTA) สินค้าเกษตรและอาหารส่วนใหญ่จากไทยได้รับอัตราอากรขาเข้า 0% เมื่อมีหนังสือรับรองถิ่นกำเนิดสินค้า (Certificate of Origin) ที่ถูกต้อง ควรขอใช้สิทธินี้ทุกการขนส่ง — CO ออกโดยกรมศุลกากรไทยโดยไม่มีค่าใช้จ่ายหรือต้นทุนต่ำ และช่วยประหยัด 5% สำหรับสินค้าอาหาร/เกษตรส่วนใหญ่</span><span class="lang lang-en">Under the Thailand–Australia Free Trade Agreement (TAFTA), most agricultural and food products from Thailand attract 0% import duty when accompanied by a valid Certificate of Origin. Claim this with every shipment — the CO is free or low-cost from Thai Customs and saves 5% on most food/agri products.</span></p>
+        <table class="data-table">
+          <thead><tr><th><span class="lang lang-th">ประเภทสินค้า</span><span class="lang lang-en">Product Type</span></th><th><span class="lang lang-th">อากรมาตรฐาน</span><span class="lang lang-en">Standard Duty</span></th><th><span class="lang lang-th">อัตรา TAFTA</span><span class="lang lang-en">TAFTA Rate</span></th><th><span class="lang lang-th">หมายเหตุ</span><span class="lang lang-en">Note</span></th></tr></thead>
+          <tbody>
+            <tr data-cat="fresh"><td><span class="lang lang-th">ผลไม้และผักสด</span><span class="lang lang-en">Fresh fruit &amp; vegetables</span></td><td>0–5%</td><td>0%</td><td><span class="lang lang-th">ต้องมี Certificate of Origin</span><span class="lang lang-en">Certificate of Origin required</span></td></tr>
+            <tr data-cat="beverage"><td><span class="lang lang-th">เครื่องดื่มจากพืช (น้ำผลไม้ น้ำมะพร้าว)</span><span class="lang lang-en">Plant beverages (juice, coconut water)</span></td><td>5%</td><td>0%</td><td>HS 2009</td></tr>
+            <tr data-cat="all"><td><span class="lang lang-th">อาหารแปรรูป (บรรจุ กระป๋อง)</span><span class="lang lang-en">Processed food (packaged, canned)</span></td><td>0–5%</td><td>0%</td><td><span class="lang lang-th">ส่วนใหญ่ยกเลิกอากร</span><span class="lang lang-en">Most categories eliminated</span></td></tr>
+            <tr data-cat="agro"><td><span class="lang lang-th">ผลิตภัณฑ์ไม้และไม้ไผ่</span><span class="lang lang-en">Timber &amp; bamboo products</span></td><td>0–5%</td><td>0%</td><td><span class="lang lang-th">มีเงื่อนไขด้านชีวภาพเพิ่มเติม</span><span class="lang lang-en">Plus biosecurity conditions</span></td></tr>
+            <tr data-cat="agro"><td><span class="lang lang-th">ปุ๋ยและอาหารสัตว์</span><span class="lang lang-en">Fertilisers &amp; stockfeed</span></td><td>0%</td><td>0%</td><td><span class="lang lang-th">ยังต้องมีใบอนุญาตนำเข้า</span><span class="lang lang-en">Import permit still required</span></td></tr>
+            <tr data-cat="grain"><td><span class="lang lang-th">ข้าว</span><span class="lang lang-en">Rice</span></td><td><span class="lang lang-th">แตกต่าง</span><span class="lang lang-en">Varies</span></td><td><span class="lang lang-th">SSG อาจทำงาน</span><span class="lang lang-en">SSG may activate</span></td><td><span class="lang lang-th">มีมาตรการปกป้องพิเศษ</span><span class="lang lang-en">Special safeguard provisions apply</span></td></tr>
+            <tr data-cat="grain"><td><span class="lang lang-th">น้ำตาล</span><span class="lang lang-en">Sugar</span></td><td><span class="lang lang-th">แตกต่าง</span><span class="lang lang-en">Varies</span></td><td><span class="lang lang-th">SSG อาจทำงาน</span><span class="lang lang-en">SSG may activate</span></td><td><span class="lang lang-th">ตรวจสถานะ SSG กับ ABF</span><span class="lang lang-en">Check current SSG status with ABF</span></td></tr>
+            <tr data-cat="supplement"><td><span class="lang lang-th">สมุนไพร/ผลิตภัณฑ์เสริมอาหาร</span><span class="lang lang-en">Herbal/therapeutic products</span></td><td>0%</td><td>0%</td><td><span class="lang lang-th">ยังต้องจดทะเบียน TGA</span><span class="lang lang-en">TGA registration still required</span></td></tr>
+          </tbody>
+        </table>
+        <div class="info-box info-box-orange">
+          <strong><span class="lang lang-th">⚠️ แจ้งเตือนมาตรการปกป้องพิเศษ (SSG)</span><span class="lang lang-en">⚠️ Special Safeguard (SSG) Alert</span></strong>
+          <span class="lang lang-th">สำหรับข้าว น้ำตาล และสินค้าอ่อนไหวบางชนิด อัตราพิเศษของ TAFTA อาจถูกระงับชั่วคราวหากปริมาณนำเข้าเกินระดับที่ตกลง ควรตรวจสถานะการทำงานของ SSG กับ ABF ก่อนส่งสินค้าเหล่านี้</span><span class="lang lang-en">For rice, sugar, and certain other sensitive products, TAFTA's preferential rate can be temporarily suspended if import volumes exceed agreed trigger levels. Check current SSG activation status with ABF before shipping these products.</span>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.abf.gov.au/free-trade-agreements/thailand" target="_blank" rel="noopener">🤝 TAFTA — ABF</a>
+          <a class="link-chip link-chip-blue" href="https://www.abf.gov.au/free-trade-agreements/files/instructions-guidelines-thailand-aus-fta.pdf" target="_blank" rel="noopener">📋 TAFTA Guidelines (PDF)</a>
+          <a class="link-chip link-chip-warn" href="https://www.customs.go.th" target="_blank" rel="noopener">🇹🇭 Thai Customs (issue CO)</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 6 -->
+    <div class="tree-node" id="node-6">
+      <div class="node-header" onclick="toggleNode('node-6')">
+        <div class="node-number">6</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">จัดเตรียมเอกสารการขนส่งและฉลากที่ถูกต้องทั้งหมด</span><span class="lang lang-en">Prepare All Shipment Documentation &amp; Compliant Labels</span></div>
+          <div class="node-agency">DAFF / FSANZ / ABF / Thai DOA / ACFS</div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">เอกสารทั้งหมดต้องสมบูรณ์ก่อนสินค้าออกจากไทย ฉลากอาหารของออสเตรเลียต้องเป็นไปตาม Australia New Zealand Food Standards Code ฉลากต้องเป็นภาษาอังกฤษและมีองค์ประกอบที่บังคับครบถ้วนก่อนสินค้าจะถึงออสเตรเลีย</span><span class="lang lang-en">All documentation must be complete before cargo departs Thailand. Australian food labels must comply with the Australia New Zealand Food Standards Code. Labels must be in English and include mandatory elements before the goods arrive in Australia.</span></p>
+        <table class="data-table">
+          <thead><tr><th><span class="lang lang-th">เอกสาร</span><span class="lang lang-en">Document</span></th><th><span class="lang lang-th">ใช้กับ</span><span class="lang lang-en">Applies To</span></th><th><span class="lang lang-th">ออกโดย</span><span class="lang lang-en">Issued By</span></th><th><span class="lang lang-th">เว็บไซต์</span><span class="lang lang-en">Website</span></th></tr></thead>
+          <tbody>
+            <tr><td><span class="lang lang-th">ใบกำกับสินค้าและบัญชีบรรจุหีบห่อ</span><span class="lang lang-en">Commercial Invoice &amp; Packing List</span></td><td><span class="lang lang-th">ทุกการขนส่ง</span><span class="lang lang-en">All shipments</span></td><td><span class="lang lang-th">ผู้ส่งออกไทย</span><span class="lang lang-en">Thai exporter</span></td><td>—</td></tr>
+            <tr><td><span class="lang lang-th">ใบตราส่งสินค้า / Air Waybill</span><span class="lang lang-en">Bill of Lading / Air Waybill</span></td><td><span class="lang lang-th">ทุกการขนส่ง</span><span class="lang lang-en">All shipments</span></td><td><span class="lang lang-th">ผู้ขนส่งสินค้า</span><span class="lang lang-en">Freight carrier</span></td><td>—</td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรองสุขอนามัยพืช ePhyto</span><span class="lang lang-en">ePhyto Phytosanitary Certificate</span></td><td><span class="lang lang-th">สินค้าที่มีถิ่นกำเนิดจากพืช</span><span class="lang lang-en">All plant-origin products</span></td><td>Thai DOA / ACFS</td><td><a href="https://e-phyto.doa.go.th" target="_blank" rel="noopener">e-phyto.doa.go.th</a></td></tr>
+            <tr><td><span class="lang lang-th">หนังสือรับรองถิ่นกำเนิดสินค้า (แบบ TAFTA)</span><span class="lang lang-en">Certificate of Origin (TAFTA Form)</span></td><td><span class="lang lang-th">ทุกการขนส่ง (เพื่ออากร 0%)</span><span class="lang lang-en">All shipments (for 0% duty)</span></td><td><span class="lang lang-th">กรมศุลกากรไทย</span><span class="lang lang-en">Thai Customs Dept</span></td><td><a href="https://www.customs.go.th" target="_blank" rel="noopener">customs.go.th</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบอนุญาตนำเข้าด้านชีวภาพ</span><span class="lang lang-en">Biosecurity Import Permit</span></td><td><span class="lang lang-th">หาก BICON กำหนด</span><span class="lang lang-en">If BICON requires it</span></td><td><span class="lang lang-th">DAFF ผ่าน BICON</span><span class="lang lang-en">DAFF via BICON</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/online-services/bicon/bicon-permit" target="_blank" rel="noopener">BICON Permits</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรองการจัดการความปลอดภัยอาหาร (FSMC)</span><span class="lang lang-en">Food Safety Management Cert (FSMC)</span></td><td><span class="lang lang-th">หากสินค้าอยู่ในบัญชี IFCO</span><span class="lang lang-en">If product on IFCO list</span></td><td><span class="lang lang-th">หน่วยงานที่ JAS-ANZ รับรอง</span><span class="lang lang-en">JAS-ANZ accredited body</span></td><td><a href="https://www.jas-anz.org" target="_blank" rel="noopener">jas-anz.org</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรองสุขอนามัย/สัตวแพทย์</span><span class="lang lang-en">Health / Veterinary Certificate</span></td><td><span class="lang lang-th">ผลิตภัณฑ์จากสัตว์ นมบางชนิด</span><span class="lang lang-en">Animal products, some dairy</span></td><td>Thai DLD / ACFS</td><td><a href="https://www.acfs.go.th" target="_blank" rel="noopener">acfs.go.th</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรอง HACCP (สถานที่ผลิต)</span><span class="lang lang-en">HACCP Certificate (facility)</span></td><td><span class="lang lang-th">แนะนำสำหรับอาหารทุกชนิด</span><span class="lang lang-en">Recommended all food</span></td><td>SGS / BV / Intertek TH</td><td><a href="https://www.jas-anz.org" target="_blank" rel="noopener">jas-anz.org</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรองการตรวจก่อนการขนส่ง</span><span class="lang lang-en">Pre-shipment Inspection Cert</span></td><td><span class="lang lang-th">แนะนำอย่างยิ่ง (ความเสี่ยงยาเสพติด)</span><span class="lang lang-en">Strongly recommended (drug risk)</span></td><td>SGS / Intertek / Bureau Veritas</td><td><a href="https://www.sgs.com/en/thailand" target="_blank" rel="noopener">sgs.com/thailand</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรอง AEO (กรมศุลกากรไทย)</span><span class="lang lang-en">AEO Certificate (Thai Customs)</span></td><td><span class="lang lang-th">ผู้ส่งออกปริมาณสูง</span><span class="lang lang-en">High-volume exporters</span></td><td><span class="lang lang-th">กรมศุลกากรไทย</span><span class="lang lang-en">Thai Customs Dept</span></td><td><a href="https://www.customs.go.th" target="_blank" rel="noopener">customs.go.th/aeo</a></td></tr>
+          </tbody>
+        </table>
+        <div class="info-box info-box-blue">
+          <strong><span class="lang lang-th">🏷️ องค์ประกอบฉลากที่บังคับตาม FSANZ (อาหารทุกชนิด)</span><span class="lang lang-en">🏷️ FSANZ Mandatory Label Elements (all food)</span></strong>
+          <span class="lang lang-th">ชื่อสินค้า • รายการส่วนผสม (เรียงตามน้ำหนักจากมากไปน้อย) • ตารางข้อมูลโภชนาการ (NIP) • การแสดงสารก่อภูมิแพ้ • ถิ่นกำเนิดสินค้า ("Product of Thailand") • ชื่อและที่อยู่ในออสเตรเลียของผู้นำเข้า/ผู้บรรจุ • เลขที่รุ่นการผลิต • การระบุวันที่ (ควรบริโภคก่อน/ควรบริโภคก่อน) • น้ำหนัก/ปริมาตรสุทธิ • คำแนะนำการเก็บรักษา (ถ้ามี)</span><span class="lang lang-en">Product name • Ingredient list (descending weight order) • Nutrition Information Panel (NIP) • Allergen declarations • Country of Origin ("Product of Thailand" — bar chart for fresh food) • Name &amp; Australian address of importer/packer • Lot identification • Date marking (use-by or best before) • Net weight/volume • Storage instructions (if applicable)</span>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.foodstandards.gov.au/consumer/labelling" target="_blank" rel="noopener">🏷️ FSANZ Label Guide</a>
+          <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/how" target="_blank" rel="noopener">📋 How to Import Food — DAFF</a>
+          <a class="link-chip link-chip-warn" href="https://www.industry.gov.au/consumer-protection/country-of-origin-food-labelling" target="_blank" rel="noopener">🇦🇺 Country of Origin Labelling</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 7 -->
+    <div class="tree-node" id="node-7">
+      <div class="node-header" onclick="toggleNode('node-7')">
+        <div class="node-number">7</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">การรับรองด้านยาเสพติดและของต้องห้าม (แนะนำสำหรับสินค้าถิ่นกำเนิดไทย)</span><span class="lang lang-en">Drug &amp; Contraband Certification (Recommended for Thai Origin)</span></div>
+          <div class="node-agency">ABF / SGS / Intertek / Bureau Veritas / Thai Customs AEO</div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">เนื่องจาก ABF เข้มงวดการตรวจสินค้าถิ่นกำเนิดไทยในช่วงปี 2025–2026 หลังการยึดยาเสพติดจำนวนสูงเป็นประวัติการณ์ ผู้ส่งออกไทยควรสร้างประวัติการปฏิบัติตามกฎระเบียบเชิงรุก แม้ไม่มีใบรับรองใดที่รับรองการตรวจปล่อยของ ABF ได้ แต่การควบคุมห่วงโซ่อุปทานหลายด้านช่วยลดความเสี่ยงความล่าช้าอย่างมีนัยสำคัญและแสดงเจตนาสุจริต</span><span class="lang lang-en">Due to heightened ABF scrutiny of Thai-origin cargo in 2025–2026 following record drug seizures, Thai exporters should proactively build a compliance record. While no single certificate can guarantee ABF clearance, a combination of supply chain controls significantly reduces delay risk and demonstrates good faith.</span></p>
+        <div class="info-box info-box-red">
+          <strong><span class="lang lang-th">🚨 แจ้งเตือน ABF: สินค้าถิ่นกำเนิดไทยอยู่ภายใต้การตรวจเข้มงวด (2025–2026)</span><span class="lang lang-en">🚨 ABF Alert: Thai-Origin Cargo Under Elevated Scrutiny (2025–2026)</span></strong>
+          <span class="lang lang-th">ทางการออสเตรเลียยึดเมทแอมเฟตามีนได้สูงสุดเป็นประวัติการณ์ที่ 9.2 ตันในปี 2025 จากหลายแหล่ง โดยพัสดุและตู้คอนเทนเนอร์ถิ่นกำเนิดไทยเป็นหนึ่งในเป้าหมายการตรวจเข้มงวด ผู้นำเข้าครั้งแรกที่ไม่มีประวัติการปฏิบัติมีความเสี่ยงสูงสุดที่จะถูกตรวจเข้ม (Intensive Examination – IE) ซึ่งอาจทำให้สินค้าล่าช้า 5–10 วันทำการ</span><span class="lang lang-en">Australian authorities intercepted a record 9.2 tonnes of methamphetamine in 2025 from various origins, with Thai-origin parcels and containers among targets of elevated inspection. First-time importers with no compliance history face the highest risk of Intensive Examination (IE), which can delay cargo by 5–10 business days.</span>
+        </div>
+        <table class="data-table">
+          <thead><tr><th><span class="lang lang-th">การควบคุม / ใบรับรอง</span><span class="lang lang-en">Control / Certification</span></th><th><span class="lang lang-th">ออกโดย</span><span class="lang lang-en">Issued By</span></th><th><span class="lang lang-th">แสดงถึงสิ่งใด</span><span class="lang lang-en">What It Demonstrates</span></th><th><span class="lang lang-th">ลิงก์</span><span class="lang lang-en">Link</span></th></tr></thead>
+          <tbody>
+            <tr><td>HACCP / GMP / ISO 22000</td><td><span class="lang lang-th">หน่วยงานที่ JAS-ANZ หรือ IAF รับรอง</span><span class="lang lang-en">JAS-ANZ or IAF accredited body</span></td><td><span class="lang lang-th">การควบคุมการเข้าถึงสถานที่ผลิต กระบวนการผลิตที่ตรวจสอบการเปิดได้</span><span class="lang lang-en">Controlled facility access, tamper-evident production process</span></td><td><a href="https://www.jas-anz.org" target="_blank" rel="noopener">jas-anz.org</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรอง AEO ของไทย</span><span class="lang lang-en">Thai AEO Certificate</span></td><td><span class="lang lang-th">กรมศุลกากรไทย</span><span class="lang lang-en">Thai Customs Department</span></td><td><span class="lang lang-th">สถานะผู้ประกอบการที่ได้รับอนุญาต — ลดอัตราการสุ่มตรวจของ ABF</span><span class="lang lang-en">Authorised Economic Operator status — reduces ABF random examination rate</span></td><td><a href="https://www.customs.go.th" target="_blank" rel="noopener">customs.go.th</a></td></tr>
+            <tr><td><span class="lang lang-th">ใบรับรองการตรวจก่อนการขนส่ง</span><span class="lang lang-en">Pre-shipment Inspection Cert</span></td><td>SGS / Intertek / Bureau Veritas</td><td><span class="lang lang-th">การตรวจสอบโดยบุคคลที่สามถึงเนื้อหาสินค้าและการผนึกตู้คอนเทนเนอร์ขณะบรรจุ</span><span class="lang lang-en">Third-party verification of cargo contents and container seal at loading</span></td><td><a href="https://www.sgs.com/en/supply-chain" target="_blank" rel="noopener">sgs.com</a></td></tr>
+            <tr><td><span class="lang lang-th">บาร์โค้ด GS1 และการตามสอบย้อนกลับรุ่นการผลิต</span><span class="lang lang-en">GS1 Barcodes &amp; Lot Traceability</span></td><td>GS1 Thailand / GS1 Australia</td><td><span class="lang lang-th">ห่วงโซ่การควบคุมที่มีเอกสารครบถ้วนตั้งแต่ฟาร์มถึงท่าเรือ</span><span class="lang lang-en">Full documented chain of custody from farm to port</span></td><td><a href="https://www.gs1au.org" target="_blank" rel="noopener">gs1au.org</a></td></tr>
+            <tr><td><span class="lang lang-th">ผู้รับจัดการขนส่งที่เป็นสมาชิก FIATA</span><span class="lang lang-en">FIATA-member Freight Forwarder</span></td><td><span class="lang lang-th">ผู้ให้บริการที่ FIATA รับรอง</span><span class="lang lang-en">FIATA-certified provider</span></td><td><span class="lang lang-th">บันทึกการดูแลสินค้า การผนึกที่ตรวจสอบการเปิดได้ พร้อมการส่งมอบที่มีเอกสาร</span><span class="lang lang-en">Custody records, tamper-evident sealing with documented handover</span></td><td><a href="https://www.fiata.org/membership/fiata-members/" target="_blank" rel="noopener">fiata.org</a></td></tr>
+          </tbody>
+        </table>
+        <div class="links-row">
+          <a class="link-chip link-chip-warn" href="https://www.customs.go.th" target="_blank" rel="noopener">🇹🇭 Thai Customs AEO</a>
+          <a class="link-chip link-chip-blue" href="https://www.sgs.com/en/agricultural-food/food-and-beverage" target="_blank" rel="noopener">🔬 SGS Food Safety</a>
+          <a class="link-chip link-chip-blue" href="https://www.intertek.com/food/" target="_blank" rel="noopener">🔬 Intertek Food</a>
+          <a class="link-chip" href="https://www.gs1au.org" target="_blank" rel="noopener">📊 GS1 Australia</a>
+          <a class="link-chip" href="https://www.abf.gov.au/smuggling-crimes-and-reporting" target="_blank" rel="noopener">🚔 ABF Smuggling Info</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 8 -->
+    <div class="tree-node" id="node-8">
+      <div class="node-header" onclick="toggleNode('node-8')">
+        <div class="node-number">8</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">ยื่นใบขนสินค้าขาเข้าฉบับเต็ม (FID) ผ่าน Integrated Cargo System</span><span class="lang lang-en">Lodge Full Import Declaration (FID) via Integrated Cargo System</span></div>
+          <div class="node-agency"><span class="lang lang-th">ABF – กองกำลังพิทักษ์ชายแดนออสเตรเลีย</span><span class="lang lang-en">ABF – Australian Border Force</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">ใบขนสินค้าขาเข้าฉบับเต็ม (FID) จำเป็นสำหรับการขนส่งเชิงพาณิชย์มูลค่าเกิน AUD $1,000 ตัวแทนออกของที่มีใบอนุญาตจะยื่นใบนี้ใน Integrated Cargo System (ICS) ของ ABF ระบบ ICS จะส่งต่อการขนส่งอาหารไปยัง DAFF โดยอัตโนมัติตามอัตราการตรวจ IFIS ที่เกี่ยวข้อง</span><span class="lang lang-en">A Full Import Declaration (FID) is required for commercial shipments over AUD $1,000. Your licensed customs broker lodges this in ABF's Integrated Cargo System (ICS). The ICS automatically refers food shipments to DAFF at the relevant IFIS inspection rate.</span></p>
+        <div class="outcomes">
+          <div class="outcome outcome-info">
+            <div class="outcome-icon">💰</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">GST จัดเก็บโดยไม่คำนึงถึงอัตราอากร</span><span class="lang lang-en">GST applies regardless of duty rate</span></div>
+              <div class="outcome-text"><span class="lang lang-th">แม้อัตรา TAFTA จะเป็น 0% ก็ต้องเสียภาษีสินค้าและบริการ (GST) 10% ของมูลค่าศุลกากร + ค่าประกันภัย + ค่าขนส่ง (มูลค่า CIF) สำหรับสินค้าต่ำกว่า AUD $1,000: ใช้การยื่นแบบอย่างง่าย แต่ GST ยังคงเรียกเก็บตั้งแต่ AUD $0 (เกณฑ์ LVT)</span><span class="lang lang-en">Even if TAFTA rate is 0%, 10% GST applies on the customs value + insurance + freight (CIF value). For goods under AUD $1,000: simplified entry, GST still applies from AUD $0 (LVT threshold).</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-warn">
+            <div class="outcome-icon">⚖️</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ค่าปรับกรณีสำแดงข้อมูลผิด: สูงสุด AUD $12,600</span><span class="lang lang-en">Incorrect declaration penalty: up to AUD $12,600</span></div>
+              <div class="outcome-text"><span class="lang lang-th">เป็นความรับผิดโดยเด็ดขาด ด้วยเหตุนี้การใช้ตัวแทนที่มีใบอนุญาตจึงสำคัญมากสำหรับผู้นำเข้าครั้งแรกที่อาจไม่ทราบกฎการจำแนกทั้งหมดและคำถามด้าน Community Protection</span><span class="lang lang-en">Strict liability applies. This is why using a licensed broker is critical for first-time importers who may not know all classification rules and Community Protection questions.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.abf.gov.au/help-and-support/ics/integrated-cargo-system-(ics)" target="_blank" rel="noopener">📦 ICS — ABF</a>
+          <a class="link-chip link-chip-blue" href="https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import" target="_blank" rel="noopener">📋 How to Import — ABF</a>
+          <a class="link-chip link-chip-blue" href="https://www.abf.gov.au/licensing/brokers/brokerages" target="_blank" rel="noopener">🤝 Find a Licensed Broker</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 9 -->
+    <div class="tree-node" id="node-9">
+      <div class="node-header" onclick="toggleNode('node-9')">
+        <div class="node-number">9</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">เมื่อสินค้าถึง: การตรวจด้านชีวภาพและอาหารของ DAFF</span><span class="lang lang-en">On-Arrival: DAFF Biosecurity &amp; Food Inspection</span></div>
+          <div class="node-agency"><span class="lang lang-th">DAFF — โครงการตรวจสอบอาหารนำเข้า / เจ้าหน้าที่ด้านชีวภาพ</span><span class="lang lang-en">DAFF — Imported Food Inspection Scheme / Biosecurity Officers</span></div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">เมื่อสินค้ามาถึง DAFF อาจดำเนินการตรวจด้านชีวภาพ และ/หรือการตรวจความปลอดภัยอาหาร IFIS หากถูกส่งตรวจ จะมีการออกใบรับรองควบคุมอาหาร (FCC) และสินค้าจะกระจายไม่ได้จนกว่าจะได้รับการตรวจปล่อย</span><span class="lang lang-en">On arrival, DAFF may conduct biosecurity inspection and/or IFIS food safety inspection. If referred, a Food Control Certificate (FCC) is issued and goods cannot be distributed until cleared.</span></p>
+        <div class="outcomes">
+          <div class="outcome outcome-yes">
+            <div class="outcome-icon">✅</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ผ่าน — ปล่อยเพื่อกระจายและจำหน่าย</span><span class="lang lang-en">CLEARED — Released for distribution and sale</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ผ่านการตรวจด้านชีวภาพ การตรวจฉลาก การประเมินด้วยสายตา และ (หากสุ่มตัวอย่าง) การทดสอบทางห้องปฏิบัติการ มีการออกคำแนะนำการตรวจอาหารนำเข้า (IFIA) ยืนยันการปล่อย สินค้าเข้าสู่การค้าของออสเตรเลีย</span><span class="lang lang-en">Passes biosecurity check, label inspection, visual assessment, and (if sampled) laboratory tests. Imported Food Inspection Advice (IFIA) issued confirming release. Goods enter Australian commerce.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-warn">
+            <div class="outcome-icon">🔬</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ส่งตรวจห้องปฏิบัติการ — กักสินค้าไว้</span><span class="lang lang-en">REFERRED FOR LAB TESTING — Goods on hold</span></div>
+              <div class="outcome-text"><span class="lang lang-th">เสนอห้องปฏิบัติการที่ DAFF แต่งตั้ง อาหารความเสี่ยง: กักไว้จนกว่าผลจะออก อาหารการเฝ้าระวัง: อาจปล่อยระหว่างรอผล (ตามการตัดสินเชิงความเสี่ยง) มีการตรวจเสมือนจริงสำหรับอาหารเฝ้าระวังที่เข้าเกณฑ์ผ่าน Microsoft Teams</span><span class="lang lang-en">Nominate a DAFF-appointed analyst laboratory. Risk foods: held until results. Surveillance foods: may be released pending results (risk-based decision). Virtual inspections available for label/visual checks of eligible surveillance foods via Microsoft Teams.</span></div>
+            </div>
+          </div>
+          <div class="outcome outcome-stop">
+            <div class="outcome-icon">❌</div>
+            <div class="outcome-content">
+              <div class="outcome-label"><span class="lang lang-th">ไม่ผ่าน — ติดฉลากใหม่ ส่งกลับ บำบัด หรือทำลาย</span><span class="lang lang-en">FAIL — Relabel, re-export, treat, or destroy</span></div>
+              <div class="outcome-text"><span class="lang lang-th">ทางเลือก: (1) ติดฉลากใหม่หากเป็นเพียงการไม่ปฏิบัติด้านฉลาก (2) บำบัด (การรมยา การฉายรังสี) หากเป็นปัญหาด้านชีวภาพ (3) ส่งกลับไทย (4) ทำลายภายใต้การกำกับของ DAFF ค่าใช้จ่ายทั้งหมดผู้นำเข้าเป็นผู้รับภาระ การไม่ผ่านซ้ำจะทำให้อัตราการตรวจเพิ่มเป็น 100%</span><span class="lang lang-en">Options: (1) Relabel if only a labelling non-compliance, (2) Treat (fumigation, irradiation) if biosecurity issue, (3) Re-export to Thailand, (4) Destruction under DAFF supervision. All costs borne by importer. Repeat failures trigger 100% inspection rate.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/inspection-testing" target="_blank" rel="noopener">🔬 IFIS Inspection Process — DAFF</a>
+          <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/inspection-testing/failing-food-reports" target="_blank" rel="noopener">📊 Failing Food Reports</a>
+        </div>
+      </div>
+    </div>
+    <div class="tree-connector"></div>
+
+    <!-- NODE 10 -->
+    <div class="tree-node" id="node-10">
+      <div class="node-header" onclick="toggleNode('node-10')">
+        <div class="node-number">10</div>
+        <div class="node-title-block">
+          <div class="node-title"><span class="lang lang-th">การจดทะเบียนความปลอดภัยอาหารระดับรัฐ/มณฑลและการจำหน่าย</span><span class="lang lang-en">State/Territory Food Safety Registration &amp; Distribution</span></div>
+          <div class="node-agency">NSW Food Authority / VIC DHHS / QLD FSAQ / other state bodies</div>
+        </div>
+        <div class="node-toggle">▶</div>
+      </div>
+      <div class="node-body">
+        <p class="node-desc"><span class="lang lang-th">เมื่อ DAFF ตรวจปล่อยสินค้าแล้ว กฎหมายความปลอดภัยอาหารระดับรัฐและมณฑลจะมีผลบังคับใช้ ธุรกิจที่จัดการอาหารในออสเตรเลียต้องจดทะเบียนกับหน่วยงานอาหารของรัฐที่เกี่ยวข้อง ข้อกำหนดแตกต่างกันตามแต่ละรัฐ</span><span class="lang lang-en">Once DAFF clears the goods, state and territory food safety laws apply. Any business handling food in Australia must be registered with the relevant state food authority. Requirements vary by state.</span></p>
+        <table class="data-table">
+          <thead><tr><th><span class="lang lang-th">รัฐ/มณฑล</span><span class="lang lang-en">State/Territory</span></th><th><span class="lang lang-th">หน่วยงานอาหาร</span><span class="lang lang-en">Food Authority</span></th><th><span class="lang lang-th">เว็บจดทะเบียน</span><span class="lang lang-en">Registration Portal</span></th></tr></thead>
+          <tbody>
+            <tr><td><span class="lang lang-th">นิวเซาท์เวลส์ (ซิดนีย์)</span><span class="lang lang-en">New South Wales (Sydney)</span></td><td>NSW Food Authority</td><td><a href="https://www.foodauthority.nsw.gov.au" target="_blank" rel="noopener">foodauthority.nsw.gov.au</a></td></tr>
+            <tr><td><span class="lang lang-th">วิกตอเรีย (เมลเบิร์น)</span><span class="lang lang-en">Victoria (Melbourne)</span></td><td>Vic Dept of Health</td><td><a href="https://www.health.vic.gov.au/food-safety" target="_blank" rel="noopener">health.vic.gov.au/food-safety</a></td></tr>
+            <tr><td><span class="lang lang-th">ควีนส์แลนด์ (บริสเบน)</span><span class="lang lang-en">Queensland (Brisbane)</span></td><td>Qld Food Safety Advisory</td><td><a href="https://www.health.qld.gov.au/public-health/food-safety" target="_blank" rel="noopener">health.qld.gov.au</a></td></tr>
+            <tr><td><span class="lang lang-th">ออสเตรเลียตะวันตก (เพิร์ท)</span><span class="lang lang-en">Western Australia (Perth)</span></td><td>Dept of Health WA</td><td><a href="https://ww2.health.wa.gov.au/Articles/F_I/Food-safety-and-hygiene" target="_blank" rel="noopener">health.wa.gov.au</a></td></tr>
+            <tr><td><span class="lang lang-th">ออสเตรเลียใต้ (แอเดเลด)</span><span class="lang lang-en">South Australia (Adelaide)</span></td><td>SA Health / PrimeSafe</td><td><a href="https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/public+health/food+safety" target="_blank" rel="noopener">sahealth.sa.gov.au</a></td></tr>
+          </tbody>
+        </table>
+        <div class="links-row">
+          <a class="link-chip" href="https://www.foodauthority.nsw.gov.au" target="_blank" rel="noopener">🏛️ NSW Food Authority</a>
+          <a class="link-chip link-chip-blue" href="https://www.foodstandards.gov.au" target="_blank" rel="noopener">📖 FSANZ National Standards</a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end tree-wrapper -->
+
+  <div class="divider"></div>
+
+  <!-- BROKERS -->
+  <h2 class="section-title"><span class="lang lang-th">ตัวแทนออกของที่มีใบอนุญาตที่แนะนำ</span><span class="lang lang-en">Recommended Licensed Customs Brokers</span></h2>
+  <p class="section-sub"><span class="lang lang-th">ตัวแทนที่ได้รับใบอนุญาตจาก ABF ซึ่งมีประสบการณ์การนำเข้าอาหารและสินค้าเกษตร ควรตรวจสอบสถานะใบอนุญาตปัจจุบันที่ทะเบียนทางการของ ABF</span><span class="lang lang-en">ABF-licensed brokers with food and agricultural import experience. Verify current licence status at the official ABF directory.</span></p>
+  <div class="broker-grid">
+    <div class="broker-card">
+      <div class="broker-name">Harders International</div>
+      <div class="broker-spec"><span class="lang lang-th">ผู้เชี่ยวชาญด้านอาหารและสินค้าเน่าเสีย ได้รับการรับรองจาก DAFF สมาชิกโครงการ Australian Trusted Trader</span><span class="lang lang-en">Food &amp; perishables specialist; DAFF-accredited; Australian Trusted Trader program member</span></div>
+      <div class="broker-tags">
+        <span class="broker-tag tag-plant"><span class="lang lang-th">ผลิตผลสด</span><span class="lang lang-en">Fresh Produce</span></span>
+        <span class="broker-tag tag-processed"><span class="lang lang-th">เครื่องดื่ม</span><span class="lang lang-en">Beverages</span></span>
+      </div>
+      <a class="broker-web" href="https://harders.com.au/global-logistics/industries/food-perishables/" target="_blank" rel="noopener">🌐 harders.com.au</a>
+      <div class="broker-rec"><span class="lang lang-th">⭐ แนะนำสำหรับผลิตผลสดและเครื่องดื่มจากพืชจากเอเชียตะวันออกเฉียงใต้</span><span class="lang lang-en">⭐ Recommended for fresh produce &amp; plant beverages from SE Asia</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">Toll Global Forwarding</div>
+      <div class="broker-spec"><span class="lang lang-th">เครือข่ายทั่วโลก บริการ 3PL ครบวงจร เชี่ยวชาญ TAFTA ทุกท่าเรือหลักของออสเตรเลีย</span><span class="lang lang-en">Global network; full 3PL; TAFTA expertise; all major Australian ports</span></div>
+      <div class="broker-tags">
+        <span class="broker-tag tag-agro"><span class="lang lang-th">3PL ครบวงจร</span><span class="lang lang-en">Full 3PL</span></span>
+        <span class="broker-tag tag-processed"><span class="lang lang-th">เชี่ยวชาญ TAFTA</span><span class="lang lang-en">TAFTA Expert</span></span>
+      </div>
+      <a class="broker-web" href="https://www.tollgroup.com/solutions/transportation/customs-quarantine" target="_blank" rel="noopener">🌐 tollgroup.com</a>
+      <div class="broker-rec"><span class="lang lang-th">⭐ เหมาะสำหรับการขนส่งเกษตร/อาหารปริมาณมากหรือซับซ้อน</span><span class="lang lang-en">⭐ Best for large-volume or complex agri/food consignments</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">365 Freight &amp; Customs</div>
+      <div class="broker-spec"><span class="lang lang-th">ผู้เชี่ยวชาญนำเข้าอาหาร ลดหย่อนภาษี ตั้งอยู่ซิดนีย์ เหมาะกับ SME</span><span class="lang lang-en">Food import specialist; duty minimisation; Sydney-based; SME-friendly</span></div>
+      <div class="broker-tags">
+        <span class="broker-tag tag-plant"><span class="lang lang-th">นำเข้าอาหาร</span><span class="lang lang-en">Food Import</span></span>
+        <span class="broker-tag tag-processed"><span class="lang lang-th">ประหยัดอากร</span><span class="lang lang-en">Duty Savings</span></span>
+      </div>
+      <a class="broker-web" href="https://365freight.com.au/services/food-import-australia/" target="_blank" rel="noopener">🌐 365freight.com.au</a>
+      <div class="broker-rec"><span class="lang lang-th">⭐ เหมาะสำหรับผู้นำเข้าอาหารครั้งแรกและการขนส่งขนาดเล็ก</span><span class="lang lang-en">⭐ Good for first-time food importers and small shipments</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">Bollinger Shipping Agency</div>
+      <div class="broker-spec"><span class="lang lang-th">ผู้เชี่ยวชาญในซิดนีย์ตั้งแต่ปี 1949 สมาชิก CBFCA อาหารและสินค้าทั่วไป</span><span class="lang lang-en">Sydney specialist since 1949; CBFCA member; food &amp; general cargo</span></div>
+      <div class="broker-tags">
+        <span class="broker-tag tag-processed"><span class="lang lang-th">อาหารทั่วไป</span><span class="lang lang-en">General Food</span></span>
+        <span class="broker-tag tag-agro"><span class="lang lang-th">ท่าเรือซิดนีย์</span><span class="lang lang-en">Sydney Port</span></span>
+      </div>
+      <a class="broker-web" href="https://www.bollinger.com.au" target="_blank" rel="noopener">🌐 bollinger.com.au</a>
+      <div class="broker-rec"><span class="lang lang-th">⭐ ตัวแทนที่ก่อตั้งมานานมีความสัมพันธ์ที่ดีกับท่าเรือ</span><span class="lang lang-en">⭐ Established agency with strong port-side relationships</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">Online Customs &amp; Forwarding</div>
+      <div class="broker-spec"><span class="lang lang-th">ผู้เชี่ยวชาญอาหารและเครื่องดื่ม เรตติง 5 ดาว นอร์ทซิดนีย์</span><span class="lang lang-en">Food &amp; beverage specialist; 5-star rated; North Sydney</span></div>
+      <div class="broker-tags">
+        <span class="broker-tag tag-plant"><span class="lang lang-th">อาหารและเครื่องดื่ม</span><span class="lang lang-en">Food &amp; Bev</span></span>
+        <span class="broker-tag tag-processed"><span class="lang lang-th">เหมาะกับ SME</span><span class="lang lang-en">SME Friendly</span></span>
+      </div>
+      <a class="broker-web" href="https://www.customsbrokershub.com.au/brokers/online-customs-forwarding-pty-ltd" target="_blank" rel="noopener">🌐 customsbrokershub.com.au</a>
+      <div class="broker-rec"><span class="lang lang-th">⭐ บริการตอบสนองรวดเร็วสำหรับผู้นำเข้าขนาดเล็กถึงกลาง</span><span class="lang lang-en">⭐ Responsive service for small–mid size importers</span></div>
+    </div>
+    <div class="broker-card" style="background: var(--color-primary-light); border-color: var(--color-primary);">
+      <div class="broker-name"><span class="lang lang-th">ค้นหาตัวแทนที่มีใบอนุญาตทั้งหมด</span><span class="lang lang-en">Find All Licensed Brokers</span></div>
+      <div class="broker-spec"><span class="lang lang-th">ทำเนียบทางการของ ABF ของตัวแทนออกของและสำนักงานที่มีใบอนุญาตทั้งหมดในออสเตรเลีย</span><span class="lang lang-en">Official ABF directory of all licensed customs brokers and brokerages in Australia</span></div>
+      <div class="broker-tags"></div>
+      <a class="broker-web" href="https://www.abf.gov.au/licensing/brokers/brokerages" target="_blank" rel="noopener">🌐 ABF Brokers Directory</a>
+      <div class="broker-rec"><span class="lang lang-th">นอกจากนี้: </span><span class="lang lang-en">Also: </span><a href="https://www.customsbrokershub.com.au" target="_blank" rel="noopener" style="color: var(--color-primary);">customsbrokershub.com.au</a></div>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    <strong><span class="lang lang-th">ข้อจำกัดความรับผิด:</span><span class="lang lang-en">Disclaimer:</span></strong> <span class="lang lang-th">แผนภูมิการตัดสินใจนี้เป็นแหล่งข้อมูลทั่วไปที่จัดทำขึ้นเพื่อวัตถุประสงค์ด้านการศึกษาและการให้คำปรึกษาเท่านั้น เงื่อนไขการนำเข้า อัตราอากร การจำแนกความปลอดภัยอาหาร และข้อกำหนดด้านกฎระเบียบเปลี่ยนแปลงอยู่เสมอ ควรตรวจสอบข้อกำหนดปัจจุบันผ่านระบบทางการของรัฐบาลออสเตรเลีย (BICON, DAFF, ABF) ก่อนส่งสินค้าเสมอ และขอคำแนะนำจากตัวแทนออกของที่มีใบอนุญาตหรือที่ปรึกษาด้านกฎระเบียบที่ขึ้นทะเบียนสำหรับการขนส่งแต่ละครั้ง ข้อมูล ณ เดือนกรกฎาคม 2026</span><span class="lang lang-en">This decision tree is a general information resource prepared for educational and consulting purposes only. Import conditions, duty rates, food safety classifications, and regulatory requirements change regularly. Always verify current requirements through official Australian Government systems (BICON, DAFF, ABF) before shipping. Seek advice from a licensed customs broker or registered regulatory consultant for individual shipments. Current as of July 2026.</span>
+  </div>
+
+</div>
+</div><!-- end page-general -->
+
+
+<!-- ===========================
+     PAGE 2: COCONUT WATER CASE
+     =========================== -->
+<div class="page" id="page-casestudy">
+<div class="case-hero">
+  <div class="case-hero-inner">
+    <div>
+      <div style="font-size: var(--text-xs); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.7; margin-bottom: var(--space-3);">📋 <span class="lang lang-th">ตัวอย่างประกอบ — กรณีศึกษาหนึ่งตัวอย่าง</span><span class="lang lang-en">Worked Example — One Illustrative Case</span></div>
+      <h1><span class="lang lang-th">ตัวอย่าง: น้ำมะพร้าวสด<br><em style="font-style: italic; opacity: 0.9;">(ดิบ ไม่ผ่านความร้อน)</em></span><span class="lang lang-en">Example: Fresh Coconut Water<br><em style="font-style: italic; opacity: 0.9;">(Raw, No Heat Treatment)</em></span></h1>
+      <p><span class="lang lang-th">นี่คือ<strong>ตัวอย่างประกอบเพียงหนึ่งตัวอย่าง</strong>ของสถานการณ์การนำเข้าที่ท้าทาย น้ำมะพร้าวสดถูกเลือกเพราะเป็นสินค้าดิบที่ต้องควบคุมห่วงโซ่ความเย็นและอยู่ภายใต้การตรวจสอบเข้มของ ABF สำหรับสินค้าต้นทางไทย <strong>กระบวนการ 10 ขั้นตอนเดียวกันนี้ใช้ได้กับสินค้าเกษตรและเกษตรอุตสาหกรรมทุกประเภท</strong> โปรดใช้แผนภูมิการตัดสินใจในหน้าหลักสำหรับสินค้าของท่านเอง ลิงก์ทั้งหมดเป็นพอร์ทัลทางการที่ตรวจสอบแล้ว</span><span class="lang lang-en">This is just <strong>one illustrative worked example</strong> of a challenging import scenario. Raw coconut water was chosen because it is a raw product requiring cold-chain control and is under current ABF scrutiny for Thai-origin cargo. <strong>The very same 10-step process applies to every agricultural and agro-industrial category.</strong> Use the decision tree on the main page for your own product. All links are verified official portals.</span></p>
+    </div>
+    <div class="case-stats">
+      <div class="case-stat"><div class="case-stat-value">Surveillance</div><div class="case-stat-label"><span class="lang lang-th">การจำแนก IFIS (ก.ค. 2026)</span><span class="lang lang-en">IFIS Classification (Jul 2026)</span></div></div>
+      <div class="case-stat"><div class="case-stat-value">5%</div><div class="case-stat-label"><span class="lang lang-th">อัตราการสุ่มตรวจ</span><span class="lang lang-en">Random Inspection Rate</span></div></div>
+      <div class="case-stat"><div class="case-stat-value">0% TAFTA</div><div class="case-stat-label"><span class="lang lang-th">อากรขาเข้า (เทียบ 5% มาตรฐาน)</span><span class="lang lang-en">Import Duty (vs 5% standard)</span></div></div>
+      <div class="case-stat"><div class="case-stat-value">~8–12 wks</div><div class="case-stat-label"><span class="lang lang-th">เวลาเตรียมการขนส่งครั้งแรก</span><span class="lang lang-en">First-shipment setup time</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="container section">
+
+  <div class="info-box info-box-red">
+    <strong><span class="lang lang-th">🚨 ความเสี่ยงสำคัญ: น้ำมะพร้าวดิบ / ไม่ผ่านการพาสเจอร์ไรซ์</span><span class="lang lang-en">🚨 Critical Risk: Raw / Unpasteurised Coconut Water</span></strong>
+    <span class="lang lang-th">น้ำมะพร้าวเชิงพาณิชย์ที่จำหน่ายในออสเตรเลียเกือบทั้งหมดผ่านการพาสเจอร์ไรซ์หรือบรรจุแบบปลอดเชื้อ (aseptic) น้ำมะพร้าวดิบ/ไม่ผ่านการพาสเจอร์ไรซ์เน่าเสียง่าย (อายุการเก็บรักษาแช่เย็นเพียง 2–5 วันหากไม่ผ่านการบำบัด) และมีความเสี่ยงเชื้อ Salmonella DAFF ใช้มาตรฐานการตรวจ Salmonella: n=10, c=0 ต้องตรวจไม่พบใน 25 กรัม หากผลตรวจไม่ผ่าน จะถูกทำลาย/ส่งกลับ และยกระดับการตรวจเป็น 100% สำหรับการขนส่ง 5 ครั้งถัดไป กรณีนี้สมมติว่าผู้ส่งออกมีเหตุผลทางการค้าที่เหมาะสมสำหรับสินค้าดิบ (เช่น สินค้าสดระดับพรีเมียม/เพื่อสุขภาพสำหรับธุรกิจบริการอาหาร/ค้าปลีกเฉพาะกลุ่ม) และสามารถรักษาห่วงโซ่ความเย็นได้ตลอด</span><span class="lang lang-en">Commercial coconut water sold in Australia is almost universally pasteurised or aseptically packaged. Raw/unpasteurised coconut water is highly perishable (2–5 day refrigerated shelf-life without treatment) and carries Salmonella risk. DAFF applies Salmonella testing standard: n=10, c=0, not detected in 25g. A failed test results in destruction/re-export AND elevation to 100% inspection for the next 5 shipments. This case assumes the exporter has a valid commercial case for raw product (e.g., premium fresh/health-focused product for foodservice/niche retail) and can maintain cold chain throughout.</span>
+  </div>
+
+  <h2 class="section-title" style="margin-top: var(--space-8);"><span class="lang lang-th">ไทม์ไลน์กระบวนการทีละขั้นตอน</span><span class="lang lang-en">Step-by-Step Process Timeline</span></h2>
+  <p class="section-sub"><span class="lang lang-th">ตั้งแต่การสอบถามครั้งแรกจนถึงการตรวจปล่อยสินค้าครั้งแรกในออสเตรเลีย ประมาณ 8–12 สัปดาห์สำหรับผู้นำเข้าครั้งแรกที่ยังไม่มีประวัติ</span><span class="lang lang-en">From first enquiry to first cleared shipment in Australia. Estimated 8–12 weeks for a first-time importer with no prior history.</span></p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot">1</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 1 — ประเทศไทย (สัปดาห์ที่ 1–2)</span><span class="lang lang-en">Phase 1 — Thailand (Weeks 1–2)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">ตรวจสอบ BICON — ยืนยันว่าสินค้านำเข้าได้และระบุเงื่อนไข</span><span class="lang lang-en">BICON Check — Confirm product is permitted &amp; identify conditions</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">ค้นหาใน BICON ด้วยคำว่า "coconut water" และ "coconut juice" โดยทั่วไปสินค้าอยู่ภายใต้ HS Code <strong>2009.89</strong> (น้ำผลไม้/ผักอื่น ๆ ที่มิได้จำแนกไว้ที่อื่น) ข้อค้นพบสำคัญ: น้ำมะพร้าวบรรจุเชิงพาณิชย์นำเข้าได้ — ไม่ต้องมีใบอนุญาตนำเข้าด้านความปลอดภัยทางชีวภาพ — แต่ต้องมีใบรับรองสุขอนามัยพืช (phytosanitary certificate)</span><span class="lang lang-en">Search BICON for "coconut water" and "coconut juice". Product typically falls under HS Code <strong>2009.89</strong> (other fruit/vegetable juices, not elsewhere classified). Key finding: commercially packaged coconut water is permitted — no biosecurity import permit required — but phytosanitary certificate is required.</span></p>
+          <ul>
+            <li><span class="lang lang-th">เข้าสู่ระบบ (หรือใช้การเข้าแบบ guest) ที่ <strong>bicon.agriculture.gov.au</strong></span><span class="lang lang-en">Log in (or use guest access) at <strong>bicon.agriculture.gov.au</strong></span></li>
+            <li><span class="lang lang-th">ค้นหา: "coconut water" — ตรวจสอบเงื่อนไขด้านความปลอดภัยทางชีวภาพและความปลอดภัยด้านอาหาร (รายการแถบสีชมพู)</span><span class="lang lang-en">Search: "coconut water" — review biosecurity conditions and food safety conditions (pink-shaded entries)</span></li>
+            <li><span class="lang lang-th">ยืนยัน: <strong>ไม่ต้องมีใบอนุญาตนำเข้า</strong> สำหรับน้ำมะพร้าวที่ปิดผนึกเชิงพาณิชย์</span><span class="lang lang-en">Confirm: <strong>No import permit required</strong> for commercially sealed coconut water</span></li>
+            <li><span class="lang lang-th">ยืนยัน: <strong>ต้องมีใบรับรองสุขอนามัยพืช</strong> — ยื่นขอผ่านระบบ ePhyto ของกรมวิชาการเกษตรไทย (Thai DOA)</span><span class="lang lang-en">Confirm: <strong>Phytosanitary certificate required</strong> — apply via Thai DOA ePhyto system</span></li>
+            <li><span class="lang lang-th">ตรวจสอบข้อกำหนดการกำจัดศัตรูพืช (โดยทั่วไปไม่มีสำหรับของเหลวที่บรรจุเชิงพาณิชย์)</span><span class="lang lang-en">Note any treatment requirements (typically none for commercially packaged liquid)</span></li>
+          </ul>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip" href="https://bicon.agriculture.gov.au" target="_blank" rel="noopener">🔍 BICON — Start Here</a>
+            <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/type/coconut-milk-drinks" target="_blank" rel="noopener">🥥 DAFF Coconut Products</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot">2</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 1 — ประเทศไทย (สัปดาห์ที่ 2–8)</span><span class="lang lang-en">Phase 1 — Thailand (Weeks 2–8)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">ขอใบรับรอง HACCP สำหรับสถานที่ผลิต</span><span class="lang lang-en">Obtain HACCP Certification for Production Facility</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">สถานที่ผลิตและบรรจุต้องได้รับการรับรอง HACCP จากหน่วยงานรับรองที่ได้รับการรับรองจาก JAS-ANZ หรือ IAF สำหรับน้ำมะพร้าวดิบ/ไม่ผ่านการพาสเจอร์ไรซ์ เรื่องนี้สำคัญมาก — เอกสาร HACCP ต้องแสดงการควบคุมความเสี่ยงทางจุลชีววิทยาที่รัดกุมตั้งแต่การเก็บเกี่ยว การขนส่ง การแปรรูป และการบรรจุ</span><span class="lang lang-en">The production and packaging facility must be HACCP-certified by a JAS-ANZ or IAF-accredited certification body. For raw/unpasteurised coconut water, this is especially critical — HACCP documentation must demonstrate robust controls for microbiological risk at harvest, transport, processing, and packaging.</span></p>
+          <ul>
+            <li><span class="lang lang-th"><strong>เหตุใดจึงสำคัญ:</strong> เสริมความน่าเชื่อถือกับ DAFF จำเป็นสำหรับการขอ FSMC ในอนาคต และเป็นหลักฐานการผลิตที่ตรวจสอบได้สำหรับการตรวจสอบของ ABF</span><span class="lang lang-en"><strong>Why it matters:</strong> Supports credibility with DAFF; required for future FSMC applications; documents tamper-evident production for ABF drug scrutiny purposes</span></li>
+            <li><span class="lang lang-th"><strong>หน่วยรับรองในไทย:</strong> SGS Thailand, Bureau Veritas Thailand, Intertek Thailand, TÜV SÜD Thailand, NSF Thailand</span><span class="lang lang-en"><strong>Accredited certifiers in Thailand:</strong> SGS Thailand, Bureau Veritas Thailand, Intertek Thailand, TÜV SÜD Thailand, NSF Thailand</span></li>
+            <li><span class="lang lang-th"><strong>ค่าใช้จ่ายโดยประมาณ:</strong> THB 50,000–120,000 สำหรับการรับรองครั้งแรก + การตรวจติดตามประจำปี</span><span class="lang lang-en"><strong>Estimated cost:</strong> THB 50,000–120,000 for initial certification + annual surveillance audits</span></li>
+            <li><span class="lang lang-th"><strong>ระยะเวลา:</strong> 4–8 สัปดาห์สำหรับการเตรียมการ การตรวจณ สถานที่ และการออกใบรับรอง</span><span class="lang lang-en"><strong>Timeline:</strong> 4–8 weeks for preparation, on-site audit, and certificate issuance</span></li>
+            <li><span class="lang lang-th"><strong>ตรวจสอบการรับรองที่:</strong> </span><span class="lang lang-en"><strong>Verify accreditation at:</strong> </span><a href="https://www.jas-anz.org" target="_blank" rel="noopener">jas-anz.org</a> <span class="lang lang-th">หรือ</span><span class="lang lang-en">or</span> <a href="https://www.iaf.nu" target="_blank" rel="noopener">iaf.nu</a></li>
+          </ul>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip link-chip-blue" href="https://www.sgs.com/en/thailand" target="_blank" rel="noopener">SGS Thailand</a>
+            <a class="link-chip link-chip-blue" href="https://www.bureauveritas.co.th" target="_blank" rel="noopener">Bureau Veritas Thailand</a>
+            <a class="link-chip" href="https://www.jas-anz.org/find-an-accredited-cert-body" target="_blank" rel="noopener">✅ Find JAS-ANZ Accredited Body</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot">3</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 1 — ประเทศไทย (สัปดาห์ที่ 3–6)</span><span class="lang lang-en">Phase 1 — Thailand (Weeks 3–6)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">จัดทำฉลากที่สอดคล้อง FSANZ (ภาษาอังกฤษ)</span><span class="lang lang-en">Prepare FSANZ-Compliant Label (English)</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">กฎหมายอาหารของออสเตรเลียกำหนดให้ฉลากอาหารทั้งหมดต้องสอดคล้องกับ Australia New Zealand Food Standards Code ก่อนสินค้ามาถึงออสเตรเลีย สำหรับน้ำมะพร้าวสดดิบ มีข้อกำหนดเฉพาะดังนี้:</span><span class="lang lang-en">Australian food law requires all food labels to comply with the Australia New Zealand Food Standards Code before goods arrive in Australia. For raw fresh coconut water, specific requirements apply:</span></p>
+          <ul>
+            <li><span class="lang lang-th"><strong>ชื่อสินค้า:</strong> "Fresh Coconut Water" (ถูกต้อง ห้ามติดฉลากว่า "coconut milk")</span><span class="lang lang-en"><strong>Product name:</strong> "Fresh Coconut Water" (accurate; cannot be labelled as "coconut milk")</span></li>
+            <li><span class="lang lang-th"><strong>รายการส่วนผสม:</strong> "Coconut Water (100%)" — ส่วนผสมเดียว ไม่มีวัตถุเจือปนหากดิบจริง</span><span class="lang lang-en"><strong>Ingredient list:</strong> "Coconut Water (100%)" — single ingredient, no additives if truly raw</span></li>
+            <li><span class="lang lang-th"><strong>ตารางข้อมูลโภชนาการ:</strong> ต่อ 100 มล. และต่อหนึ่งหน่วยบริโภค (เช่น 250 มล.)</span><span class="lang lang-en"><strong>Nutrition Information Panel:</strong> Per 100mL and per serve (e.g., 250mL)</span></li>
+            <li><span class="lang lang-th"><strong>ประเทศต้นกำเนิด:</strong> "Product of Thailand" — ต้องมีแผนภูมิแท่ง (bar chart) สำหรับอาหารสดบรรจุหีบห่อ</span><span class="lang lang-en"><strong>Country of Origin:</strong> "Product of Thailand" — bar chart mandatory for packaged fresh food</span></li>
+            <li><span class="lang lang-th"><strong>ที่อยู่ผู้นำเข้าในออสเตรเลีย:</strong> ต้องระบุชื่อและที่อยู่ในออสเตรเลีย (จึงเป็นเหตุที่ต้องมีตัวแทนหรือผู้จัดจำหน่ายในออสเตรเลีย)</span><span class="lang lang-en"><strong>Australian importer address:</strong> Name and Australian address required (this is why you need an AU presence or distributor)</span></li>
+            <li><span class="lang lang-th"><strong>การระบุวันที่:</strong> วันหมดอายุ (use-by ไม่ใช่เพียง best before — เป็นสินค้าดิบเน่าเสียง่าย)</span><span class="lang lang-en"><strong>Date marking:</strong> Use-by date (not just best before — raw perishable product)</span></li>
+            <li><span class="lang lang-th"><strong>การเก็บรักษา:</strong> "Keep refrigerated. Best consumed within X days of opening"</span><span class="lang lang-en"><strong>Storage:</strong> "Keep refrigerated. Best consumed within X days of opening"</span></li>
+            <li><span class="lang lang-th"><strong>สารก่อภูมิแพ้:</strong> มะพร้าวจัดเป็นสารก่อภูมิแพ้กลุ่มถั่วเปลือกตาม Food Standards Code — ต้องระบุ: "Contains tree nuts (coconut)"</span><span class="lang lang-en"><strong>Allergen:</strong> Coconut is classified as a tree nut allergen under the Food Standards Code — must declare: "Contains tree nuts (coconut)"</span></li>
+            <li><span class="lang lang-th"><strong>คำเตือน (แนะนำอย่างยิ่ง):</strong> "Unpasteurised product. Not recommended for pregnant women, elderly, young children, or immunocompromised individuals"</span><span class="lang lang-en"><strong>Advisory (strongly recommended):</strong> "Unpasteurised product. Not recommended for pregnant women, elderly, young children, or immunocompromised individuals"</span></li>
+          </ul>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip" href="https://www.foodstandards.gov.au/consumer/labelling" target="_blank" rel="noopener">🏷️ FSANZ Label Guide</a>
+            <a class="link-chip link-chip-blue" href="https://www.foodstandards.gov.au/food-standards-code" target="_blank" rel="noopener">📖 Food Standards Code</a>
+            <a class="link-chip link-chip-warn" href="https://www.industry.gov.au/consumer-protection/country-of-origin-food-labelling" target="_blank" rel="noopener">🇦🇺 Country of Origin (Bar Chart)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot">4</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 2 — การจัดตั้งในออสเตรเลีย (สัปดาห์ที่ 4–8)</span><span class="lang lang-en">Phase 2 — Australia Setup (Weeks 4–8)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">จดทะเบียน ABN + ว่าจ้างตัวแทนออกของ + จัดที่อยู่ผู้นำเข้าในออสเตรเลีย</span><span class="lang lang-en">Register ABN + Engage Customs Broker + Set Up Australian Importer Address</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">ผู้ส่งออกไทยไม่จำเป็นต้องมีบริษัทในออสเตรเลีย แต่ต้องจัดหาที่อยู่ผู้นำเข้าในออสเตรเลียสำหรับฉลากอาหาร มีแนวทางที่เป็นไปได้สามทาง:</span><span class="lang lang-en">The Thai exporter does not need an Australian company, but must arrange an Australian importer address for the food label. Three practical paths:</span></p>
+          <ul>
+            <li><span class="lang lang-th"><strong>ทางเลือก A (ง่ายที่สุด):</strong> ว่าจ้างผู้จัดจำหน่ายหรือคลังสินค้า 3PL ในออสเตรเลีย — ใช้ที่อยู่ของเขาบนฉลาก และเขาเป็นผู้นำเข้าตามกฎหมาย รับผิดชอบด้านความปลอดภัยอาหาร</span><span class="lang lang-en"><strong>Path A (simplest):</strong> Engage an Australian distributor or 3PL warehouse — their address goes on the label; they become importer of record. They take on food safety and liability responsibilities.</span></li>
+            <li><span class="lang lang-th"><strong>ทางเลือก B (นิติบุคคลต่างชาติ):</strong> จดทะเบียน ABN ในฐานะนิติบุคคลต่างชาติ (ฟรีที่ </span><span class="lang lang-en"><strong>Path B (foreign entity):</strong> Register ABN as foreign entity (free at </span><a href="https://abr.business.gov.au" target="_blank" rel="noopener">abr.business.gov.au</a><span class="lang lang-th">) + ใช้บริการที่อยู่จดทะเบียน (AUD $20–50/เดือน)</span><span class="lang lang-en">) + use a registered address service (AUD $20–50/month)</span></li>
+            <li><span class="lang lang-th"><strong>ทางเลือก C (บริษัทออสเตรเลีย):</strong> จดทะเบียน Pty Ltd ผ่าน </span><span class="lang lang-en"><strong>Path C (Australian company):</strong> Register Pty Ltd via </span><a href="https://asic.gov.au" target="_blank" rel="noopener">ASIC</a> <span class="lang lang-th">(ประมาณ AUD $538) แนะนำสำหรับการดำเนินงานเชิงพาณิชย์ระยะยาว</span><span class="lang lang-en">(~AUD $538). Recommended for ongoing commercial-scale operations.</span></li>
+          </ul>
+          <p style="margin-top: var(--space-3);"><span class="lang lang-th"><strong>ตัวแทนออกของ:</strong> แจ้งข้อมูลแก่ตัวแทนที่เลือก: สินค้าดิบ/ไม่ผ่านการพาสเจอร์ไรซ์ ต้นทางไทย ต้องใช้ตู้คอนเทนเนอร์แช่เย็น (2–4°C) สถานะ CO ตาม TAFTA มี ePhyto แล้ว และจัดชั้นเป็น Surveillance Food (อัตราสุ่มตรวจ 5%)</span><span class="lang lang-en"><strong>Customs Broker:</strong> Brief your chosen broker on: raw/unpasteurised product, Thai origin, reefer container required (2–4°C), TAFTA CO status, ePhyto issued, Surveillance food classification (5% inspection rate).</span></p>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip" href="https://abr.business.gov.au" target="_blank" rel="noopener">🔑 Apply for ABN</a>
+            <a class="link-chip link-chip-blue" href="https://asic.gov.au/for-business/registering-a-company/" target="_blank" rel="noopener">🏢 Register Pty Ltd (ASIC)</a>
+            <a class="link-chip link-chip-warn" href="https://www.abf.gov.au/licensing/brokers/brokerages" target="_blank" rel="noopener">🤝 ABF Brokers Directory</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot">5</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 2 — ก่อนการขนส่งที่ประเทศไทย (สัปดาห์ที่ 6–10)</span><span class="lang lang-en">Phase 2 — Thailand Pre-Shipment (Weeks 6–10)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">ขอ ePhyto + หนังสือรับรองถิ่นกำเนิดสินค้า (CO) + การตรวจก่อนการขนส่ง</span><span class="lang lang-en">Obtain ePhyto + Certificate of Origin + Pre-shipment Inspection</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">ต้องขอเอกสารสำคัญสามฉบับก่อนบรรจุตู้คอนเทนเนอร์แช่เย็น:</span><span class="lang lang-en">Three critical documents must be obtained before the reefer container is loaded:</span></p>
+          <ul>
+            <li><span class="lang lang-th"><strong>ใบรับรอง ePhyto:</strong> ยื่นขอที่พอร์ทัล ePhyto ของ Thai DOA (</span><span class="lang lang-en"><strong>ePhyto Certificate:</strong> Apply at Thai DOA ePhyto portal (</span><a href="https://e-phyto.doa.go.th" target="_blank" rel="noopener">e-phyto.doa.go.th</a><span class="lang lang-th">) เผื่อเวลา 5–10 วันทำการสำหรับการยื่นครั้งแรก ePhyto จะถูกส่งดิจิทัลไปยัง DAFF ผ่าน IPPC ePhyto Hub</span><span class="lang lang-en">). Allow 5–10 business days for first application. The ePhyto is sent digitally to DAFF via the IPPC ePhyto Hub.</span></li>
+            <li><span class="lang lang-th"><strong>หนังสือรับรองถิ่นกำเนิด (TAFTA):</strong> ยื่นขอที่กรมศุลกากร (</span><span class="lang lang-en"><strong>Certificate of Origin (TAFTA):</strong> Apply at Thai Customs Dept (</span><a href="https://www.customs.go.th" target="_blank" rel="noopener">customs.go.th</a><span class="lang lang-th">) หรือหอการค้าที่ได้รับอนุญาต ช่วยประหยัดอากร 5% = ประหยัดอย่างมากสำหรับการขนส่งขนาดใหญ่</span><span class="lang lang-en">) or authorised Chamber of Commerce. Saves 5% duty = significant saving on larger shipments.</span></li>
+            <li><span class="lang lang-th"><strong>การตรวจก่อนการขนส่ง:</strong> ว่าจ้าง SGS, Intertek หรือ Bureau Veritas ตรวจตู้คอนเทนเนอร์ที่ปิดผนึกขณะบรรจุ โดยจะบันทึก: หมายเลขซีลตู้คอนเทนเนอร์ การตรวจสินค้าด้วยสายตา การตั้งค่าอุณหภูมิ ใบรับรองนี้เป็นหลักฐานจากบุคคลที่สามถึงความสมบูรณ์ของสินค้าสำหรับการตรวจของ ABF</span><span class="lang lang-en"><strong>Pre-shipment Inspection:</strong> Engage SGS, Intertek, or Bureau Veritas to inspect the sealed reefer container at loading. They document: container seal number, visual inspection of contents, temperature setting. This certificate provides third-party evidence of cargo integrity for ABF drug scrutiny purposes.</span></li>
+            <li><span class="lang lang-th"><strong>ข้อกำหนดตู้คอนเทนเนอร์:</strong> ซีลนิรภัยสูงตามมาตรฐาน ISO 17712 ติดตั้ง data logger อุณหภูมิที่ 2–4°C และบันทึกความชื้น</span><span class="lang lang-en"><strong>Container specifications:</strong> ISO 17712-compliant high-security bolt seal; temperature data logger set at 2–4°C; humidity records</span></li>
+          </ul>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip link-chip-warn" href="https://e-phyto.doa.go.th" target="_blank" rel="noopener">🌿 Thai DOA ePhyto</a>
+            <a class="link-chip link-chip-warn" href="https://www.customs.go.th" target="_blank" rel="noopener">🇹🇭 Thai Customs (CO)</a>
+            <a class="link-chip link-chip-blue" href="https://www.sgs.com/en/supply-chain/trade-facilitation/verification/pre-shipment-inspection" target="_blank" rel="noopener">🔬 SGS Pre-shipment Inspection</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot">6</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 3 — การมาถึงออสเตรเลีย (สัปดาห์ที่ 11–12)</span><span class="lang lang-en">Phase 3 — Arrival in Australia (Weeks 11–12)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">ยื่น FID → การส่งต่อไป DAFF → Food Control Certificate → การตรวจทางห้องปฏิบัติการ</span><span class="lang lang-en">FID Lodgement → DAFF Referral → Food Control Certificate → Testing</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">ตัวแทนออกของของท่านยื่น FID ในระบบ ICS โดยขอใช้อัตรา TAFTA 0% ด้วย CO เนื่องจากน้ำมะพร้าวเป็น <strong>Surveillance Food ที่อัตราตรวจ 5%</strong> ประมาณ 1 ใน 20 ครั้งจะถูกส่งต่อไปยัง DAFF หากถูกส่งต่อ:</span><span class="lang lang-en">Your customs broker lodges the FID in ICS, claiming TAFTA 0% rate using the CO. Because coconut water is <strong>Surveillance Food at 5% inspection rate</strong>, approximately 1 in 20 shipments will be referred to DAFF. If referred:</span></p>
+          <ul>
+            <li><span class="lang lang-th">DAFF ออก <strong>Food Control Certificate (FCC)</strong> — สินค้าถูกกักไว้ จำหน่ายไม่ได้</span><span class="lang lang-en">DAFF issues <strong>Food Control Certificate (FCC)</strong> — goods held; cannot distribute</span></li>
+            <li><span class="lang lang-th">เสนอ <strong>ห้องปฏิบัติการที่ DAFF แต่งตั้ง</strong> สำหรับการทดสอบ — ควรลงทะเบียนห้องปฏิบัติการไว้ล่วงหน้า</span><span class="lang lang-en">Nominate a <strong>DAFF-appointed analyst laboratory</strong> for testing — register a lab in advance</span></li>
+            <li><span class="lang lang-th">การทดสอบมาตรฐานสำหรับน้ำมะพร้าว: <strong>Salmonella: n=10, c=0 ตรวจไม่พบใน 25 กรัม</strong></span><span class="lang lang-en">Standard test for coconut water: <strong>Salmonella: n=10, c=0, not detected in 25g</strong></span></li>
+            <li><span class="lang lang-th">มีการตรวจฉลากแบบเสมือนจริง (ลงทะเบียนที่ </span><span class="lang lang-en">Virtual label inspection available (register at </span><a href="mailto:Importedfood-postinspection@aff.gov.au">Importedfood-postinspection@aff.gov.au</a><span class="lang lang-th">) — ช่วยประหยัดเวลาสำหรับการตรวจเฉพาะฉลาก</span><span class="lang lang-en">) — saves time for label-only checks</span></li>
+            <li><span class="lang lang-th">หากผ่าน: ออก <strong>Imported Food Inspection Advice (IFIA)</strong> — ปล่อยสินค้า</span><span class="lang lang-en">If cleared: <strong>Imported Food Inspection Advice (IFIA)</strong> issued — goods released</span></li>
+          </ul>
+          <div class="info-box info-box-orange" style="margin-top: var(--space-3);">
+            <strong><span class="lang lang-th">⏱️ ความเสี่ยงห่วงโซ่ความเย็นระหว่างกักตรวจ</span><span class="lang lang-en">⏱️ Cold Chain Risk During Inspection Hold</span></strong>
+            <span class="lang lang-th">หากถูกส่งตรวจทางห้องปฏิบัติการ สินค้าอาจถูกกักเพิ่มอีก 3–7 วันทำการ สำหรับน้ำมะพร้าวดิบ (อายุเก็บ 2–5 วันหากไม่ผ่านการบำบัด) จึงเกิดความเสี่ยงทางการค้าอย่างมาก ควรพิจารณา: (1) เตรียมสต็อกสำรองให้มากขึ้น (2) ใช้สถานะ CONDCLEAR หากมีสิทธิ์ (3) พิจารณาว่าการสกัดเย็น + HPP (High Pressure Processing) คุ้มค่าทางการค้าเป็นทางเลือกแทนของสินค้าดิบทั้งหมดหรือไม่</span><span class="lang lang-en">If referred for lab testing, goods may be held 3–7 additional business days. For raw coconut water (2–5 day shelf life without treatment), this creates a serious commercial risk. Consider: (1) ensuring a larger buffer stock, (2) using CONDCLEAR status if eligible, (3) evaluating whether cold-pressed + HPP (High Pressure Processing) treatment is commercially viable as an alternative to fully raw.</span>
+          </div>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/type/coconut-milk-drinks" target="_blank" rel="noopener">🥥 DAFF Coconut Products</a>
+            <a class="link-chip link-chip-blue" href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/inspection-testing" target="_blank" rel="noopener">🔬 IFIS Inspection Process</a>
+            <a class="link-chip link-chip-blue" href="https://www.abf.gov.au/help-and-support/ics/integrated-cargo-system-(ics)" target="_blank" rel="noopener">📦 ICS — FID Lodgement</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot">7</div>
+      <div class="timeline-content">
+        <div class="timeline-phase"><span class="lang lang-th">ระยะที่ 4 — การจัดจำหน่าย (ต่อเนื่อง)</span><span class="lang lang-en">Phase 4 — Distribution (Ongoing)</span></div>
+        <div class="timeline-title"><span class="lang lang-th">จดทะเบียน NSW Food Authority + การกระจายแบบห่วงโซ่ความเย็น + ประกันความรับผิด</span><span class="lang lang-en">NSW Food Authority Registration + Cold Chain Distribution + Liability Insurance</span></div>
+        <div class="timeline-body">
+          <p><span class="lang lang-th">เมื่อ DAFF ปล่อยสินค้าแล้ว จะเข้าสู่กฎหมายอาหารระดับรัฐ สำหรับการจัดจำหน่ายจากซิดนีย์ (NSW):</span><span class="lang lang-en">Once DAFF clears goods, state food law applies. For distribution from Sydney (NSW):</span></p>
+          <ul>
+            <li><span class="lang lang-th"><strong>การจดทะเบียน NSW Food Authority:</strong> บุคคล/ธุรกิจที่ดำเนินธุรกิจอาหารใน NSW ต้องแจ้งหรือจดทะเบียน — </span><span class="lang lang-en"><strong>NSW Food Authority registration:</strong> Any person/business carrying on a food business in NSW must notify or register — </span><a href="https://www.foodauthority.nsw.gov.au" target="_blank" rel="noopener">foodauthority.nsw.gov.au</a></li>
+            <li><span class="lang lang-th"><strong>การปฏิบัติตามห่วงโซ่ความเย็น:</strong> 0–5°C ตลอดการจัดจำหน่าย ตามกฎ "2 ชั่วโมง/4 ชั่วโมง" สำหรับอาหารเน่าเสียง่ายของ NSW</span><span class="lang lang-en"><strong>Cold chain compliance:</strong> 0–5°C throughout distribution. NSW "2 hour/4 hour" perishable food rule applies</span></li>
+            <li><span class="lang lang-th"><strong>ประกันความรับผิดต่อผลิตภัณฑ์:</strong> จำเป็นสำหรับสินค้าดิบ/ไม่ผ่านการพาสเจอร์ไรซ์ ขั้นต่ำ AUD $5–10M สำหรับความรับผิดต่อสาธารณะและต่อผลิตภัณฑ์ ไม่มีผู้ค้าปลีกที่มีชื่อเสียงรายใดจะรับสินค้าอาหารดิบจากซัพพลายเออร์ที่ไม่มีประกัน</span><span class="lang lang-en"><strong>Product liability insurance:</strong> Essential for raw/unpasteurised products. Minimum AUD $5–10M public &amp; product liability. No reputable retailer will stock a raw food product from an uninsured supplier.</span></li>
+            <li><span class="lang lang-th"><strong>ช่องทางค้าปลีก:</strong> ร้านชำระดับพรีเมียม/เพื่อสุขภาพ (Harris Farm ร้านชำเอเชียเฉพาะทาง) ธุรกิจบริการอาหาร (ร้านอาหารไทย คาเฟ่) ขายออนไลน์โดยตรง ธุรกิจบริการอาหารเป็นจุดเริ่มต้นที่มีอุปสรรคน้อยที่สุดสำหรับสินค้าใหม่</span><span class="lang lang-en"><strong>Retail channel options:</strong> Premium/health grocery (Hankook, Harris Farm, specialty Asian grocers), foodservice (Thai restaurants, cafés), online direct. Foodservice is the lowest-barrier entry point for a new product.</span></li>
+          </ul>
+          <div class="links-row" style="margin-top: var(--space-3);">
+            <a class="link-chip" href="https://www.foodauthority.nsw.gov.au" target="_blank" rel="noopener">🏛️ NSW Food Authority</a>
+            <a class="link-chip link-chip-blue" href="https://www.foodstandards.gov.au" target="_blank" rel="noopener">📖 FSANZ</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end timeline -->
+
+  <div class="divider"></div>
+
+  <!-- CHECKLIST TABLE -->
+  <h2 class="section-title"><span class="lang lang-th">รายการเอกสารที่ต้องใช้ทั้งหมด — น้ำมะพร้าวสด</span><span class="lang lang-en">Complete Document Checklist — Fresh Coconut Water</span></h2>
+  <p class="section-sub"><span class="lang lang-th">เอกสารทั้งหมดที่จำเป็นสำหรับการขนส่งน้ำมะพร้าวสดต้นทางไทยมายังออสเตรเลีย</span><span class="lang lang-en">All documents required for a Thai-origin fresh coconut water shipment to Australia.</span></p>
+  <table class="data-table">
+    <thead><tr><th><span class="lang lang-th">เอกสาร</span><span class="lang lang-en">Document</span></th><th><span class="lang lang-th">สถานะ</span><span class="lang lang-en">Status</span></th><th><span class="lang lang-th">ออกโดย</span><span class="lang lang-en">Issued By</span></th><th><span class="lang lang-th">พอร์ทัลทางการ</span><span class="lang lang-en">Official Portal</span></th></tr></thead>
+    <tbody>
+      <tr><td><span class="lang lang-th">ตรวจสอบความสอดคล้อง BICON</span><span class="lang lang-en">BICON compliance check</span></td><td><span class="pill-req"><span class="lang lang-th">จำเป็น — ขั้นแรก</span><span class="lang lang-en">MANDATORY — first step</span></span></td><td><span class="lang lang-th">บริการตนเอง DAFF</span><span class="lang lang-en">DAFF self-service</span></td><td><a href="https://bicon.agriculture.gov.au" target="_blank" rel="noopener">bicon.agriculture.gov.au</a></td></tr>
+      <tr><td><span class="lang lang-th">ใบรับรองสุขอนามัยพืช ePhyto</span><span class="lang lang-en">ePhyto Phytosanitary Certificate</span></td><td><span class="pill-req"><span class="lang lang-th">จำเป็น</span><span class="lang lang-en">REQUIRED</span></span></td><td>Thai DOA / ACFS</td><td><a href="https://e-phyto.doa.go.th" target="_blank" rel="noopener">e-phyto.doa.go.th</a></td></tr>
+      <tr><td><span class="lang lang-th">หนังสือรับรองถิ่นกำเนิด (แบบ TAFTA)</span><span class="lang lang-en">Certificate of Origin (TAFTA Form)</span></td><td><span class="pill-rec"><span class="lang lang-th">แนะนำอย่างยิ่ง (ประหยัดอากร 5%)</span><span class="lang lang-en">STRONGLY RECOMMENDED (saves 5% duty)</span></span></td><td><span class="lang lang-th">กรมศุลกากร</span><span class="lang lang-en">Thai Customs Dept</span></td><td><a href="https://www.customs.go.th" target="_blank" rel="noopener">customs.go.th</a></td></tr>
+      <tr><td><span class="lang lang-th">ใบรับรอง HACCP (สถานที่ผลิต)</span><span class="lang lang-en">HACCP Certificate (production facility)</span></td><td><span class="pill-rec"><span class="lang lang-th">แนะนำอย่างยิ่ง</span><span class="lang lang-en">STRONGLY RECOMMENDED</span></span></td><td><span class="lang lang-th">หน่วยงานที่ JAS-ANZ รับรอง</span><span class="lang lang-en">JAS-ANZ accredited body</span></td><td><a href="https://www.jas-anz.org" target="_blank" rel="noopener">jas-anz.org</a></td></tr>
+      <tr><td><span class="lang lang-th">ใบรับรองการจัดการความปลอดภัยอาหาร (FSMC)</span><span class="lang lang-en">Food Safety Management Cert (FSMC)</span></td><td><span class="pill-opt"><span class="lang lang-th">ไม่จำเป็น (ก.ค. 2026)</span><span class="lang lang-en">NOT REQUIRED (Jul 2026)</span></span></td><td><span class="lang lang-th">หน่วยงานที่ JAS-ANZ รับรอง</span><span class="lang lang-en">JAS-ANZ accredited body</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/certification/safety-management-certificates" target="_blank" rel="noopener">DAFF FSMC page</a></td></tr>
+      <tr><td><span class="lang lang-th">ใบอนุญาตนำเข้าด้านความปลอดภัยทางชีวภาพ</span><span class="lang lang-en">Biosecurity Import Permit</span></td><td><span class="pill-opt"><span class="lang lang-th">ไม่จำเป็น (บรรจุเชิงพาณิชย์)</span><span class="lang lang-en">NOT REQUIRED (commercial pack)</span></span></td><td><span class="lang lang-th">DAFF ผ่าน BICON</span><span class="lang lang-en">DAFF via BICON</span></td><td><a href="https://www.agriculture.gov.au/biosecurity-trade/import/online-services/bicon/bicon-permit" target="_blank" rel="noopener">BICON permits</a></td></tr>
+      <tr><td><span class="lang lang-th">ใบรับรองการตรวจก่อนการขนส่ง</span><span class="lang lang-en">Pre-shipment Inspection Certificate</span></td><td><span class="pill-rec"><span class="lang lang-th">แนะนำอย่างยิ่ง (การตรวจของ ABF)</span><span class="lang lang-en">STRONGLY RECOMMENDED (ABF drug scrutiny)</span></span></td><td>SGS / Intertek / Bureau Veritas</td><td><a href="https://www.sgs.com/en/thailand" target="_blank" rel="noopener">sgs.com/thailand</a></td></tr>
+      <tr><td><span class="lang lang-th">ABN ของออสเตรเลีย (ผู้นำเข้าตามกฎหมาย)</span><span class="lang lang-en">Australian ABN (importer of record)</span></td><td><span class="pill-req"><span class="lang lang-th">จำเป็น</span><span class="lang lang-en">REQUIRED</span></span></td><td>ATO / ABR</td><td><a href="https://abr.business.gov.au" target="_blank" rel="noopener">abr.business.gov.au</a></td></tr>
+      <tr><td><span class="lang lang-th">ฉลากที่สอดคล้อง FSANZ (ภาษาอังกฤษ)</span><span class="lang lang-en">FSANZ-compliant label (English)</span></td><td><span class="pill-req"><span class="lang lang-th">จำเป็น</span><span class="lang lang-en">MANDATORY</span></span></td><td><span class="lang lang-th">จัดทำโดยผู้ส่งออก/ผู้นำเข้า</span><span class="lang lang-en">Prepared by exporter/importer</span></td><td><a href="https://www.foodstandards.gov.au/consumer/labelling" target="_blank" rel="noopener">foodstandards.gov.au</a></td></tr>
+      <tr><td><span class="lang lang-th">การจดทะเบียน NSW Food Authority</span><span class="lang lang-en">NSW Food Authority registration</span></td><td><span class="pill-req"><span class="lang lang-th">จำเป็น (การจัดจำหน่ายใน NSW)</span><span class="lang lang-en">REQUIRED (NSW distribution)</span></span></td><td>NSW Food Authority</td><td><a href="https://www.foodauthority.nsw.gov.au" target="_blank" rel="noopener">foodauthority.nsw.gov.au</a></td></tr>
+      <tr><td><span class="lang lang-th">ประกันความรับผิดต่อผลิตภัณฑ์</span><span class="lang lang-en">Product liability insurance</span></td><td><span class="pill-rec"><span class="lang lang-th">แนะนำอย่างยิ่ง (สินค้าดิบ)</span><span class="lang lang-en">STRONGLY RECOMMENDED (raw product)</span></span></td><td><span class="lang lang-th">บริษัทประกันออสเตรเลีย</span><span class="lang lang-en">Australian insurer</span></td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <div class="divider"></div>
+
+  <!-- KEY CONTACTS -->
+  <h2 class="section-title"><span class="lang lang-th">หน่วยงานและผู้ติดต่อสำคัญ</span><span class="lang lang-en">Key Organisations &amp; Contacts</span></h2>
+  <div class="broker-grid">
+    <div class="broker-card">
+      <div class="broker-name"><span class="lang lang-th">DAFF — สอบถามด้านการนำเข้าอาหาร</span><span class="lang lang-en">DAFF — Imported Food Queries</span></div>
+      <div class="broker-spec"><span class="lang lang-th">ความปลอดภัยการนำเข้าอาหาร IFIS FCC และข้อกำหนดการทดสอบ</span><span class="lang lang-en">Food import safety, IFIS, FCC, testing requirements</span></div>
+      <a class="broker-web" href="mailto:foodimp@aff.gov.au">📧 foodimp@aff.gov.au</a>
+      <div class="broker-rec"><span class="lang lang-th">📞 1800 900 090 (ภายในออสเตรเลีย)</span><span class="lang lang-en">📞 1800 900 090 (within Australia)</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name"><span class="lang lang-th">DAFF — การนำเข้าด้านความปลอดภัยทางชีวภาพ</span><span class="lang lang-en">DAFF — Biosecurity Imports</span></div>
+      <div class="broker-spec"><span class="lang lang-th">เงื่อนไข BICON ใบอนุญาตนำเข้า การกำจัดศัตรูพืชด้านชีวภาพ</span><span class="lang lang-en">BICON conditions, import permits, biosecurity treatments</span></div>
+      <a class="broker-web" href="mailto:imports@aff.gov.au">📧 imports@aff.gov.au</a>
+      <div class="broker-rec"><span class="lang lang-th">📞 +61 3 8318 6700 (นอกออสเตรเลีย)</span><span class="lang lang-en">📞 +61 3 8318 6700 (outside Australia)</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">Thai DOA — ePhyto</div>
+      <div class="broker-spec"><span class="lang lang-th">ใบรับรองสุขอนามัยพืชสำหรับการส่งออกสินค้าที่มีถิ่นกำเนิดจากพืชทั้งหมด</span><span class="lang lang-en">Phytosanitary certificates for all plant-origin exports</span></div>
+      <a class="broker-web" href="https://e-phyto.doa.go.th" target="_blank" rel="noopener">🌐 e-phyto.doa.go.th</a>
+      <div class="broker-rec"><span class="lang lang-th">กรมวิชาการเกษตร กระทรวงเกษตรและสหกรณ์</span><span class="lang lang-en">Ministry of Agriculture &amp; Cooperatives, Thailand</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">ACFS Thailand</div>
+      <div class="broker-spec"><span class="lang lang-th">การรับรองการส่งออกสำหรับสินค้าอาหารและเกษตร</span><span class="lang lang-en">Export certification for food and agricultural products</span></div>
+      <a class="broker-web" href="https://www.acfs.go.th" target="_blank" rel="noopener">🌐 acfs.go.th</a>
+      <div class="broker-rec"><span class="lang lang-th">สำนักงานมาตรฐานสินค้าเกษตรและอาหารแห่งชาติ (มกอช.)</span><span class="lang lang-en">National Bureau of Agricultural Commodity &amp; Food Standards</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name">NSW Food Authority</div>
+      <div class="broker-spec"><span class="lang lang-th">การจดทะเบียนธุรกิจอาหาร มาตรฐานความปลอดภัยอาหารของ NSW</span><span class="lang lang-en">Food business registration, NSW food safety standards</span></div>
+      <a class="broker-web" href="https://www.foodauthority.nsw.gov.au" target="_blank" rel="noopener">🌐 foodauthority.nsw.gov.au</a>
+      <div class="broker-rec"><span class="lang lang-th">สำหรับการจัดจำหน่ายในซิดนีย์และ NSW</span><span class="lang lang-en">For Sydney &amp; NSW distribution</span></div>
+    </div>
+    <div class="broker-card">
+      <div class="broker-name"><span class="lang lang-th">สถานเอกอัครราชทูตไทย — แคนเบอร์รา</span><span class="lang lang-en">Thai Embassy — Canberra</span></div>
+      <div class="broker-spec"><span class="lang lang-th">สำนักงานที่ปรึกษาการเกษตรไทย — แหล่งให้คำปรึกษาสำหรับผู้ส่งออกไทยที่มุ่งสู่ตลาดออสเตรเลีย</span><span class="lang lang-en">Thai agricultural attaché — advisory resource for Thai exporters targeting Australia</span></div>
+      <a class="broker-web" href="https://www.thaiembassy.org.au" target="_blank" rel="noopener">🌐 thaiembassy.org.au</a>
+      <div class="broker-rec"><span class="lang lang-th">นอกจากนี้: สำนักงานส่งเสริมการค้าในต่างประเทศ ณ นครซิดนีย์ (DITP)</span><span class="lang lang-en">Also: Thai Trade Centre Sydney (DITP)</span></div>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    <strong><span class="lang lang-th">ข้อจำกัดความรับผิดของกรณีศึกษา:</span><span class="lang lang-en">Case Study Disclaimer:</span></strong> <span class="lang lang-th">กรณีศึกษาน้ำมะพร้าวสดนี้จัดทำขึ้นเพื่อเป็นข้อมูลอ้างอิงด้านการศึกษาและการให้คำปรึกษาเท่านั้น สะท้อนเงื่อนไข ณ เดือนกรกฎาคม 2026 น้ำมะพร้าวดิบ/ไม่ผ่านการพาสเจอร์ไรซ์เป็นสินค้าที่ท้าทายเชิงพาณิชย์ในออสเตรเลีย — สินค้าส่วนใหญ่ที่พร้อมจำหน่ายใช้การพาสเจอร์ไรซ์ HPP (High Pressure Processing) หรือการบรรจุแบบปลอดเชื้อ ควรดำเนินการประเมินความเป็นไปได้ทางการค้าและกฎระเบียบอย่างครบถ้วนร่วมกับที่ปรึกษาด้านกฎระเบียบอาหารที่มีใบอนุญาตและตัวแทนออกของก่อนดำเนินการ เงื่อนไขการนำเข้าอาจเปลี่ยนแปลง — ควรตรวจสอบซ้ำผ่าน BICON เสมอ</span><span class="lang lang-en">This fresh coconut water case study is for educational and consulting reference purposes only. It reflects conditions as of July 2026. Raw/unpasteurised coconut water is a commercially challenging product in Australia — most market-ready products use pasteurisation, HPP (High Pressure Processing), or aseptic packaging. Conduct a full commercial and regulatory feasibility assessment with a licensed food regulatory consultant and customs broker before proceeding. Import conditions may change — always re-verify via BICON.</span>
+  </div>
+
+</div>
+</div><!-- end page-casestudy -->
+
+<footer>
+  <p><span class="lang lang-th">คู่มือการนำเข้าสินค้าเกษตรสู่ออสเตรเลียสำหรับผู้ส่งออกไทย · จัดทำเพื่อการให้คำปรึกษา · กรกฎาคม 2026 · ควรตรวจสอบข้อกำหนดปัจจุบันผ่าน </span><span class="lang lang-en">Australia Agricultural Import Guide for Thai Exporters · Prepared for consulting use · July 2026 · Always verify current requirements via </span><a href="https://bicon.agriculture.gov.au" target="_blank" rel="noopener">BICON</a><span class="lang lang-th"> ก่อนส่งสินค้า</span><span class="lang lang-en"> before shipping</span></p>
+</footer>
+
+<script>
+(function(){
+  const t=document.querySelector('[data-theme-toggle]'),r=document.documentElement;
+  let d=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+  r.setAttribute('data-theme',d); updateIcon(t,d);
+  if(t) t.addEventListener('click',()=>{d=d==='dark'?'light':'dark';r.setAttribute('data-theme',d);updateIcon(t,d);});
+  function updateIcon(btn,theme){if(!btn)return;btn.innerHTML=theme==='dark'?'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>':'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';}
+})();
+
+function setLang(lang){
+  const r=document.documentElement;
+  r.setAttribute('data-lang',lang);
+  r.setAttribute('lang',lang);
+  const btn=document.getElementById('lang-toggle-btn');
+  if(btn){
+    const th=btn.querySelector('.lt-th'), en=btn.querySelector('.lt-en');
+    if(th) th.classList.toggle('lt-on', lang==='th');
+    if(en) en.classList.toggle('lt-on', lang==='en');
+  }
+  // Refresh the category banner label so it uses the active language
+  const selected=document.querySelector('.product-card.selected');
+  if(selected) selectCategory(selected);
+}
+
+function activeLangText(el){
+  if(!el) return '';
+  const lang=document.documentElement.getAttribute('data-lang')||'th';
+  const span=el.querySelector('.lang-'+lang);
+  return (span?span.textContent:el.textContent).trim();
+}
+
+function showPage(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab,.mobile-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('page-'+page).classList.add('active');
+  ['tab-'+page,'mob-tab-'+page].forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('active');});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function selectCategory(el){
+  document.querySelectorAll('.product-card').forEach(c=>c.classList.remove('selected'));
+  el.classList.add('selected');
+  const cat = el.getAttribute('data-cat');
+  const banner = document.getElementById('cat-banner');
+  const nameEl = el.querySelector('.product-card-name');
+  const label = nameEl ? activeLangText(nameEl) : (document.documentElement.getAttribute('data-lang')==='th'?'ทุกหมวดหมู่':'All Categories');
+  if(cat === 'all'){
+    banner.style.display = 'none';
+  } else {
+    banner.style.display = 'flex';
+    const prefix = document.documentElement.getAttribute('data-lang')==='th' ? 'แสดงข้อมูลเด่นสำหรับ: ' : 'Showing highlights for: ';
+    document.getElementById('cat-banner-label').textContent = prefix + label;
+  }
+  document.querySelectorAll('.cat-note').forEach(function(note){
+    const nc = note.getAttribute('data-cat');
+    note.style.display = (cat === 'all' || nc === cat || nc === 'all') ? '' : 'none';
+  });
+  document.querySelectorAll('tr[data-cat]').forEach(function(row){
+    const rc = row.getAttribute('data-cat');
+    if(cat === 'all'){
+      row.classList.remove('row-highlight','row-dim');
+    } else if(rc === cat){
+      row.classList.add('row-highlight'); row.classList.remove('row-dim');
+    } else {
+      row.classList.add('row-dim'); row.classList.remove('row-highlight');
+    }
+  });
+}
+
+function toggleNode(id){
+  const node=document.getElementById(id);
+  const body=node.querySelector('.node-body');
+  if(node.classList.contains('expanded')){node.classList.remove('expanded');body.classList.remove('open');}
+  else{node.classList.add('expanded');body.classList.add('open');}
+}
+
+// Expand node 1 by default
+const n1=document.getElementById('node-1');
+n1.classList.add('expanded');
+n1.querySelector('.node-body').classList.add('open');
+
+// Initialise language state (default Thai)
+setLang(document.documentElement.getAttribute('data-lang')||'th');
+</script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
